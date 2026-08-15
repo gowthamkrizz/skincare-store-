@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Dashboard | STACKLY Premium Beauty</title>
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Styles -->
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+  <div class="dashboard-layout">
+    
+    <!-- Mobile Header -->
+    <div class="mobile-header">
+      <a href="index.html" class="mobile-logo">
+        <img src="stackly logo.webp" alt="STACKLY">
+      </a>
+      <button class="mobile-menu-btn" id="mobileMenuBtn">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+    
+    <!-- Sidebar Overlay -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+    
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <a href="index.html">
+          <img src="stackly logo.webp" alt="STACKLY Logo">
+        </a>
+        <button class="close-sidebar-btn" id="closeSidebarBtn" aria-label="Close menu">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      
+      <ul class="nav-links">
+        <li class="nav-item">
+          <a href="#" class="nav-link active" data-target="section-overview">
+            <i class="fa-solid fa-house"></i> Overview
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="#" class="nav-link" data-target="section-orders">
+            <i class="fa-solid fa-box-open"></i> My Orders
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="#" class="nav-link" data-target="section-favorites">
+            <i class="fa-solid fa-heart"></i> Favorites
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="#" class="nav-link" data-target="section-profile">
+            <i class="fa-solid fa-spa"></i> Beauty Profile
+          </a>
+        </li>
+      </ul>
+      
+      <div class="sidebar-footer">
+        <a href="login.html" class="nav-link">
+          <i class="fa-solid fa-right-from-bracket"></i> Logout
+        </a>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <header class="top-header fade-in">
+        <h1 class="page-title" id="dashboard-title">Welcome back, Sarah! ✨</h1>
+        <div class="user-profile">
+          <div class="user-avatar" id="user-avatar">S</div>
+        </div>
+      </header>
+
+      <!-- Overview Section -->
+      <div id="section-overview" class="dashboard-section-content fade-in">
+        
+        <!-- Reward Progress -->
+        <div class="progress-container fade-in delay-1">
+          <div class="progress-header">
+            <span>Silver Member</span>
+            <span style="color: var(--primary-color);">260 points to Gold ✨</span>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" id="reward-fill" data-width="74%"></div>
+          </div>
+        </div>
+
+        <div class="cards-grid delay-2">
+        <div class="metric-card">
+          <div class="metric-icon"><i class="fa-solid fa-gift"></i></div>
+          <div class="metric-details">
+            <p>Reward Points</p>
+            <h3>1,240</h3>
+          </div>
+        </div>
+        
+        <div class="metric-card">
+          <div class="metric-icon"><i class="fa-solid fa-truck-fast"></i></div>
+          <div class="metric-details">
+            <p>Active Orders</p>
+            <h3>1</h3>
+          </div>
+        </div>
+        
+        <div class="metric-card">
+          <div class="metric-icon"><i class="fa-solid fa-bag-shopping"></i></div>
+          <div class="metric-details">
+            <p>Total Purchases</p>
+            <h3>12</h3>
+          </div>
+        </div>
+      </div>
+
+      <div class="dashboard-section fade-in delay-2">
+        <div class="section-header">
+          <h2 class="section-title">Recent Orders</h2>
+          <a href="404.html" class="view-all">View All Orders</a>
+        </div>
+        
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Order ID</th>
+              <th>Date</th>
+              <th>Items</th>
+              <th>Total</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>#ORD-4589</td>
+              <td>Aug 12, 2026</td>
+              <td>Radiance Serum + 2 more</td>
+              <td>$145.00</td>
+              <td><span class="status-badge status-shipped">Shipped</span></td>
+            </tr>
+            <tr>
+              <td>#ORD-4211</td>
+              <td>Jul 05, 2026</td>
+              <td>Hydrating Night Cream</td>
+              <td>$65.00</td>
+              <td><span class="status-badge status-completed">Completed</span></td>
+            </tr>
+            <tr>
+              <td>#ORD-3990</td>
+              <td>May 22, 2026</td>
+              <td>Vitamin C Toner + 1 more</td>
+              <td>$82.50</td>
+              <td><span class="status-badge status-completed">Completed</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      
+      <!-- Daily Routine Tracker -->
+      <div class="dashboard-section fade-in delay-3">
+        <div class="section-header">
+          <h2 class="section-title">Daily Skincare Routine</h2>
+        </div>
+        <div>
+          <label class="checklist-item">
+            <input type="checkbox" class="custom-checkbox" checked>
+            <span class="checklist-text">Gentle Foaming Cleanser (Morning)</span>
+          </label>
+          <label class="checklist-item">
+            <input type="checkbox" class="custom-checkbox">
+            <span class="checklist-text">Hydrating Rosewater Toner</span>
+          </label>
+          <label class="checklist-item">
+            <input type="checkbox" class="custom-checkbox">
+            <span class="checklist-text">Vitamin C Brightening Serum</span>
+          </label>
+          <label class="checklist-item" style="border-bottom: none;">
+            <input type="checkbox" class="custom-checkbox">
+            <span class="checklist-text">SPF 50 Daily Moisturizer</span>
+          </label>
+        </div>
+      </div>
+      
+      </div> <!-- End Overview -->
+
+      <!-- Orders Section -->
+      <div id="section-orders" class="dashboard-section-content d-none">
+        <div class="dashboard-section slide-in-right">
+          <div class="section-header">
+            <h2 class="section-title">Order History & Tracking</h2>
+          </div>
+          
+          <div class="timeline delay-1">
+            <div class="timeline-item fade-in delay-2">
+              <div class="timeline-date">Aug 12, 2026 • Order #ORD-4589</div>
+              <div class="timeline-content">
+                <h4 style="margin-bottom: 0.5rem; color: var(--text-dark);">Shipped</h4>
+                <p style="color: var(--text-gray); font-size: 0.95rem; margin-bottom: 1rem;">Your package is on its way. Estimated delivery: Aug 15.</p>
+                <div style="display: flex; gap: 1rem; align-items: center;">
+                  <img src="assets/images/prod-1.webp" alt="Serum" style="width: 50px; height: 50px; border-radius: 8px; object-fit: cover;">
+                  <div>
+                    <strong style="display: block;">Radiance Serum + 2 more</strong>
+                    <span style="color: var(--primary-color); font-weight: 600;">$145.00</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            <div class="timeline-item fade-in delay-3">
+              <div class="timeline-date">Jul 05, 2026 • Order #ORD-4211</div>
+              <div class="timeline-content">
+                <h4 style="margin-bottom: 0.5rem; color: var(--text-dark);">Delivered</h4>
+                <div style="display: flex; gap: 1rem; align-items: center;">
+                  <img src="assets/images/prod-2.webp" alt="Cream" style="width: 50px; height: 50px; border-radius: 8px; object-fit: cover;">
+                  <div>
+                    <strong style="display: block;">Hydrating Night Cream</strong>
+                    <span style="color: var(--primary-color); font-weight: 600;">$65.00</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Favorites Section -->
+      <div id="section-favorites" class="dashboard-section-content d-none">
+        <div style="margin-bottom: 1.5rem;" class="slide-in-right delay-1">
+          <h2 class="section-title">Your Saved Essentials</h2>
+          <p style="color: var(--text-gray);">Items you've loved and saved for later.</p>
+        </div>
+        
+        <div class="product-grid">
+          <div class="product-card scale-up delay-2">
+            <img src="assets/images/prod-3.webp" alt="Product" class="product-img">
+            <div class="product-info">
+              <h3 class="product-title">Rosewater Toner</h3>
+              <div class="product-actions">
+                <span class="product-price">$32.00</span>
+                <button class="btn-sm" onclick="window.location.href='404.html'"><i class="fa-solid fa-cart-plus"></i></button>
+              </div>
+            </div>
+          </div>
+          
+          <div class="product-card scale-up delay-3">
+            <img src="assets/images/prod-4.webp" alt="Product" class="product-img">
+            <div class="product-info">
+              <h3 class="product-title">Vitamin C Serum</h3>
+              <div class="product-actions">
+                <span class="product-price">$85.00</span>
+                <button class="btn-sm" onclick="window.location.href='404.html'"><i class="fa-solid fa-cart-plus"></i></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Profile Section -->
+      <div id="section-profile" class="dashboard-section-content d-none">
+        <div class="dashboard-section slide-in-right delay-1">
+          <div class="section-header">
+            <h2 class="section-title">Edit Beauty Profile</h2>
+          </div>
+          
+          <div class="avatar-upload fade-in delay-2" style="margin-top: 1.5rem;">
+            <div class="avatar-preview" id="profile-avatar">S</div>
+            <div class="avatar-edit" onclick="window.location.href='404.html'"><i class="fa-solid fa-camera"></i></div>
+          </div>
+          
+          <form>
+            <div class="form-grid">
+              <div class="floating-group fade-in delay-3">
+                <input type="text" class="floating-input" placeholder=" " id="profile-fname">
+                <label class="floating-label">First Name</label>
+              </div>
+              <div class="floating-group fade-in delay-4">
+                <input type="email" class="floating-input" placeholder=" " id="profile-email">
+                <label class="floating-label">Email Address</label>
+              </div>
+            </div>
+            
+            <h4 style="margin: 1.5rem 0 1rem 0;" class="fade-in delay-5">Primary Skin Concerns</h4>
+            <div style="display: flex; gap: 1.5rem; flex-wrap: wrap;" class="fade-in delay-6">
+              <label style="display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
+                <input type="checkbox" class="custom-checkbox" checked>
+                <span>Hydration</span>
+              </label>
+              <label style="display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
+                <input type="checkbox" class="custom-checkbox">
+                <span>Anti-aging</span>
+              </label>
+              <label style="display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
+                <input type="checkbox" class="custom-checkbox" checked>
+                <span>Brightening</span>
+              </label>
+              <label style="display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
+                <input type="checkbox" class="custom-checkbox">
+                <span>Acne & Blemishes</span>
+              </label>
+            </div>
+            
+            <button type="button" class="btn-sm fade-in delay-6" style="margin-top: 2rem; padding: 0.8rem 1.5rem;" onclick="window.location.href='404.html'">Save Changes</button>
+          </form>
+        </div>
+      </div>
+      
+      <script>
+        // Set initial values from localstorage for the new profile fields
+        document.addEventListener('DOMContentLoaded', () => {
+          const userName = localStorage.getItem('dashboard_username') || 'Guest';
+          const userEmail = localStorage.getItem('dashboard_email') || 'user@example.com';
+          
+          const pName = document.getElementById('profile-fname');
+          if (pName) pName.value = userName;
+          
+          const pEmail = document.getElementById('profile-email');
+          if (pEmail) pEmail.value = userEmail;
+          
+          const pAvatar = document.getElementById('profile-avatar');
+          if (pAvatar) pAvatar.textContent = userName.charAt(0).toUpperCase();
+        });
+      </script>
+
+    </main>
+  </div>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>

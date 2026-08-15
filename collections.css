@@ -1,0 +1,701 @@
+/* collections.css - Premium Editorial Styles */
+:root {
+    --col-ivory: #F7F3ED;
+    --col-charcoal: #1E1E1C;
+    --col-beige: #E6DCD1;
+}
+
+body.collections-page {
+    background-color: var(--col-ivory);
+    color: var(--col-charcoal);
+    overflow-x: hidden;
+}
+
+/* Base Typographic Masks */
+.col-mask {
+    display: block;
+    overflow: hidden;
+}
+.col-mask-inner {
+    display: inline-block;
+}
+
+/* Buttons (from shop.css) */
+.btn-solid, .btn-outline {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem 2.5rem;
+    font-family: var(--font-main);
+    font-size: 0.85rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    text-decoration: none;
+    border: 1px solid transparent;
+    transition: all 0.5s cubic-bezier(0.19, 1, 0.22, 1);
+    cursor: pointer;
+}
+.btn-solid {
+    background: var(--col-charcoal);
+    color: #fff;
+}
+.btn-solid:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* 01 — CINEMATIC COLLECTION HERO */
+.col-hero {
+    position: relative;
+    height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding: 120px 5% 40px;
+    box-sizing: border-box;
+    align-items: center;
+    overflow: hidden;
+}
+.col-hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 600px;
+}
+.col-hero-eyebrow {
+    font-size: 0.85rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-bottom: 2rem;
+    display: block;
+}
+.col-hero h1 {
+    font-family: var(--font-luxury);
+    font-size: clamp(3rem, 5vw, 6rem);
+    line-height: 1;
+    font-weight: 400;
+    margin-bottom: 2rem;
+}
+.col-hero p {
+    font-size: 1.1rem;
+    max-width: 400px;
+}
+.col-hero-image-wrap {
+    position: relative;
+    height: 100%;
+    max-height: 75vh;
+    width: 100%;
+    z-index: 2;
+    clip-path: polygon(0 100%, 100% 100%, 100% 100%, 0 100%);
+    overflow: hidden;
+}
+.col-hero-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: scale(1.08);
+}
+.col-hero-bg-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-family: var(--font-luxury);
+    font-size: 25vw;
+    color: rgba(0,0,0,0.03);
+    white-space: nowrap;
+    z-index: 1;
+    pointer-events: none;
+}
+.col-indicator {
+    position: absolute;
+    bottom: 5%;
+    right: 5%;
+    writing-mode: vertical-rl;
+    font-size: 0.8rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+}
+
+/* 02 — COLLECTIONS NAVIGATION */
+.col-nav {
+    padding: 2rem 5%;
+    border-bottom: 1px solid rgba(0,0,0,0.1);
+    position: relative;
+    z-index: 10;
+    background: var(--col-ivory);
+}
+.col-nav ul {
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.col-nav li {
+    position: relative;
+}
+.col-nav a {
+    text-decoration: none;
+    color: var(--col-charcoal);
+    font-size: 0.85rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    display: inline-block;
+    transition: transform 0.4s ease;
+    padding-bottom: 0.5rem;
+}
+.col-nav a:hover {
+    transform: translateY(-5px);
+}
+.col-nav a::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 1px;
+    background: var(--col-charcoal);
+    transform: scaleX(0);
+    transform-origin: right;
+    transition: transform 0.4s ease;
+}
+.col-nav a:hover::after, .col-nav a.active::after {
+    transform: scaleX(1);
+    transform-origin: left;
+}
+.col-nav-num {
+    position: absolute;
+    top: -15px;
+    right: -15px;
+    font-size: 0.6rem;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+.col-nav a:hover .col-nav-num {
+    opacity: 1;
+}
+
+/* 03 — FEATURED COLLECTION / EDITORIAL SPLIT */
+.col-feature {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 5%;
+    padding: 8rem 5%;
+    align-items: center;
+    overflow: hidden;
+}
+.col-feature-img {
+    width: 100%;
+    height: 90vh;
+    object-fit: cover;
+}
+.col-feature-content {
+    padding-right: 10%;
+}
+.col-feature-num {
+    font-size: 0.85rem;
+    margin-bottom: 2rem;
+    display: block;
+}
+.col-feature h2 {
+    font-family: var(--font-luxury);
+    font-size: clamp(2rem, 3vw, 4rem);
+    line-height: 1.1;
+    margin-bottom: 1.5rem;
+}
+.col-feature p {
+    font-size: 1.1rem;
+    margin-bottom: 3rem;
+}
+.col-link-line {
+    display: inline-flex;
+    align-items: center;
+    text-decoration: none;
+    color: var(--col-charcoal);
+    font-size: 0.85rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+}
+.col-link-line span.line {
+    width: 0;
+    height: 1px;
+    background: var(--col-charcoal);
+    margin-left: 1rem;
+    transition: width 0.6s ease;
+}
+.col-link-line:hover span.line {
+    width: 50px;
+}
+.col-feature-count {
+    display: block;
+    margin-top: 4rem;
+    font-size: 0.75rem;
+    color: rgba(0,0,0,0.5);
+    opacity: 0;
+}
+
+/* 04 — COLLECTION LOOKBOOK */
+.col-lookbook-wrapper {
+    height: 100vh;
+    width: 100%;
+    overflow: hidden;
+    background: var(--col-charcoal);
+    color: var(--col-ivory);
+    position: relative;
+    padding-top: 80px; /* Safe area for header */
+    box-sizing: border-box;
+}
+.col-lookbook {
+    display: flex;
+    height: calc(100vh - 80px);
+    width: max-content;
+    align-items: center;
+    padding: 0 10vw;
+    gap: 5vw;
+}
+.lb-panel {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 40vw;
+    height: 65vh;
+}
+/* Removed individual size modifiers since user requested uniform sizes */
+.lb-panel.size-lg, .lb-panel.size-md, .lb-panel.size-sm, .lb-panel.size-wide {
+    width: 40vw; 
+    height: 65vh;
+}
+
+.lb-img-wrap {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    position: relative;
+    clip-path: polygon(0 100%, 100% 100%, 100% 100%, 0 100%);
+}
+.lb-img-wrap::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 60%;
+    background: linear-gradient(to top, rgba(0,0,0,0.6) 0%, rgba(0,0,0,0) 100%);
+    pointer-events: none;
+    z-index: 2;
+}
+.lb-img-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: scale(1.05); /* reduced scale to avoid aggressive zooming */
+}
+.lb-content {
+    position: absolute;
+    bottom: 2rem; /* Bring text inside the panel bounds to prevent cutoff */
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    padding: 0 2rem;
+    box-sizing: border-box;
+    z-index: 5;
+    text-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+.lb-content h3 {
+    font-family: var(--font-luxury);
+    font-size: clamp(2rem, 4vw, 3.5rem);
+    margin: 0;
+    line-height: 1;
+}
+.lb-num {
+    font-size: 0.85rem;
+    font-family: var(--font-main);
+    display: block;
+    margin-bottom: 0.5rem;
+}
+.lb-link {
+    color: var(--col-ivory);
+    text-decoration: none;
+    font-size: 0.75rem;
+    letter-spacing: 0.1em;
+}
+
+  /* Mobile Fallback for Lookbook */
+  @media (max-width: 768px) {
+      .col-lookbook-wrapper { height: auto; padding: 4rem 5%; }
+      .col-lookbook { height: auto; width: 100%; flex-direction: column; padding: 0; gap: 4rem; }
+      .lb-panel { width: 100% !important; height: auto !important; }
+      .lb-img-wrap { height: 50vh !important; clip-path: none !important; }
+      .lb-content { position: relative; bottom: auto; padding: 0; margin-top: 1.5rem; flex-direction: column; align-items: center; text-align: center; gap: 1rem; }
+  }
+
+/* 05 — FIND YOUR RITUAL */
+.col-ritual {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    height: 100vh;
+    background: var(--col-ivory);
+}
+.col-rit-left {
+    padding: 10% 10%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.col-rit-left h2 {
+    font-size: 0.85rem;
+    letter-spacing: 0.1em;
+    margin-bottom: 3rem;
+    text-transform: uppercase;
+}
+.rit-options {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.rit-option {
+    font-family: var(--font-luxury);
+    font-size: clamp(3rem, 5vw, 5rem);
+    line-height: 1.1;
+    color: rgba(0,0,0,0.2);
+    cursor: pointer;
+    transition: color 0.4s ease;
+    margin-bottom: 1rem;
+}
+.rit-option.active, .rit-option:hover {
+    color: var(--col-charcoal);
+}
+.rit-desc {
+    font-size: 1rem;
+    margin-top: 2rem;
+    max-width: 300px;
+    display: none;
+}
+.rit-option.active .rit-desc {
+    display: block;
+    animation: fadeIn 0.6s ease;
+}
+@keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+.col-rit-right {
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+}
+.rit-bg-img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    transition: opacity 0.8s ease, transform 1.2s ease;
+    transform: scale(1.05);
+}
+.rit-bg-img.active {
+    opacity: 1;
+    transform: scale(1);
+}
+
+/* 06 — THE COLLECTION STORY */
+.col-story {
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #fff;
+}
+.col-story-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 1;
+}
+.col-story-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.65); /* Darkened for much better text contrast */
+    z-index: 2;
+}
+.col-story-content {
+    position: relative;
+    z-index: 3;
+    max-width: 800px;
+    padding: 0 5%;
+}
+.col-story h2 {
+    font-family: var(--font-luxury);
+    font-size: clamp(3rem, 5vw, 5rem);
+    margin-bottom: 2rem;
+}
+.col-story p {
+    font-size: 1.2rem;
+    max-width: 600px;
+    margin: 0 auto;
+}
+.badge-circle {
+    position: absolute;
+    bottom: 10%;
+    right: 10%;
+    width: 120px;
+    height: 120px;
+    z-index: 3;
+    animation: rotate 15s linear infinite;
+}
+@keyframes rotate { 100% { transform: rotate(360deg); } }
+
+/* 07 — FINAL COLLECTION CTA */
+.col-final-cta {
+    padding: 10rem 5%;
+    background: var(--col-ivory);
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.col-final-bg-text {
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    font-size: 25vw;
+    font-family: var(--font-luxury);
+    color: var(--col-charcoal);
+    opacity: 0.03;
+    white-space: nowrap;
+    z-index: 1;
+}
+.col-final-content {
+    position: relative;
+    z-index: 3;
+    max-width: 40%;
+    margin-left: 5%;
+    text-align: left;
+}
+.col-final-content h2 {
+    font-family: var(--font-luxury);
+    font-size: clamp(3rem, 5vw, 6rem);
+    margin-bottom: 1.5rem;
+}
+.col-final-content p {
+    font-size: 1.1rem;
+    margin-bottom: 1.5rem;
+}
+.col-final-img-wrap {
+    position: relative;
+    width: 35vw;
+    height: 60vh;
+    z-index: 2;
+    margin-right: 5%;
+}
+.col-final-img-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.magnetic-btn {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 200px;
+    height: 200px;
+    background: var(--col-charcoal);
+    color: #fff;
+    border-radius: 50%;
+    text-decoration: none;
+    font-size: 0.85rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    z-index: 4;
+    text-align: center;
+    line-height: 1.6;
+    padding: 1rem;
+    box-sizing: border-box;
+}
+.col-final-footer {
+    position: absolute;
+    bottom: 2rem;
+    left: 5%;
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.75rem;
+    z-index: 3;
+    border-top: 1px solid rgba(0,0,0,0.1);
+    padding-top: 1rem;
+}
+.progress-line-anim {
+    position: absolute;
+    top: -1px;
+    left: 0;
+    height: 1px;
+    background: var(--col-charcoal);
+    width: 0;
+}
+
+
+
+
+.new-story-text {
+    font-family: var(--font-luxury);
+    font-size: 1.5rem;
+    color: var(--col-ivory);
+    max-width: 600px;
+    margin-top: 2rem;
+    line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+    .col-final-cta {
+        padding: 6rem 5% 8rem;
+        flex-direction: column;
+        justify-content: center;
+        height: auto;
+        min-height: 70vh;
+    }
+    .col-final-content { 
+        max-width: 100%; 
+        margin-left: 0; 
+        align-items: center; 
+        text-align: center; 
+    }
+    .col-final-content h2 {
+        font-size: clamp(2.5rem, 10vw, 4rem);
+    }
+    .col-final-bg-text {
+        font-size: 35vw;
+        top: 30%;
+    }
+    .col-final-img-wrap { display: none; }
+    .magnetic-btn { width: 180px; height: 180px; }
+}
+
+.col-final-img-wrap-top {
+    position: absolute;
+    top: 5rem;
+    right: 25%;
+    width: 250px;
+    height: 320px;
+    z-index: 2;
+}
+.col-final-img-wrap-top img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+@media (max-width: 768px) {
+    .col-final-img-wrap-top { display: none; }
+    
+    .col-hero {
+        grid-template-columns: 1fr;
+        height: auto;
+        min-height: 100vh;
+        padding: 120px 5% 40px;
+        gap: 2rem;
+        text-align: center;
+    }
+    .col-hero-content {
+        max-width: 100%;
+    }
+    .col-hero h1 {
+        font-size: clamp(2.5rem, 10vw, 4rem);
+        margin-bottom: 1rem;
+    }
+    .col-hero p {
+        margin: 0 auto;
+    }
+    .col-hero-image-wrap {
+        height: 50vh;
+        max-height: 50vh;
+    }
+    .col-hero-bg-text {
+        font-size: 40vw;
+        top: 25%;
+    }
+    .col-indicator {
+        display: none;
+    }
+    
+    .col-nav {
+        padding: 1rem 5%;
+    }
+    .col-nav ul {
+        flex-wrap: wrap;
+        gap: 1.5rem;
+        justify-content: center;
+    }
+    .col-nav a {
+        font-size: 0.75rem;
+    }
+    
+    .col-feature {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        padding: 4rem 5%;
+    }
+    .col-feature-content {
+        padding-right: 0;
+        text-align: center;
+        order: -1;
+    }
+    .col-feature h2 {
+        font-size: clamp(2rem, 8vw, 3rem);
+    }
+    .col-feature-img {
+        height: 60vh;
+    }
+    
+    .col-ritual {
+        grid-template-columns: 1fr;
+        height: auto;
+    }
+    .col-rit-left {
+        padding: 4rem 5%;
+        text-align: center;
+        align-items: center;
+    }
+    .col-rit-right {
+        height: 50vh;
+    }
+    
+    .col-story {
+        height: auto;
+        min-height: 100vh;
+        padding: 100px 5% 60px;
+    }
+    .col-story h2 {
+        font-size: clamp(2rem, 10vw, 3.5rem);
+    }
+    .col-story p {
+        font-size: 1rem;
+    }
+    .badge-circle {
+        width: 80px;
+        height: 80px;
+        bottom: 5%;
+        right: 5%;
+    }
+    .badge-circle svg {
+        width: 80px;
+        height: 80px;
+    }
+    .new-story-text {
+        font-size: 1.1rem;
+    }
+}

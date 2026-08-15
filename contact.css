@@ -1,0 +1,581 @@
+/* contact.css - Redesigned Premium Contact Page */
+:root {
+    --co-ivory: #F8F6F1;
+    --co-charcoal: #1E1E1C;
+    --co-champagne: #C9AA7A;
+    --co-font-serif: 'Playfair Display', serif;
+    --co-font-sans: 'Jost', sans-serif;
+    --co-transition: 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+body {
+    background-color: var(--co-ivory);
+    color: var(--co-charcoal);
+    overflow-x: hidden;
+}
+
+/* Utilities for Animations */
+.line-wrap {
+    overflow: hidden;
+}
+
+/* 01 - HERO */
+.co-hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 120px 5% 60px;
+    position: relative;
+    gap: 5%;
+}
+
+.co-hero-text {
+    flex: 1;
+    max-width: 600px;
+    z-index: 2;
+}
+
+.co-eyebrow {
+    font-family: var(--co-font-sans);
+    font-size: 0.85rem;
+    letter-spacing: 0.2em;
+    color: var(--co-charcoal);
+    display: block;
+    margin-bottom: 2rem;
+    text-transform: uppercase;
+}
+
+.co-h1 {
+    font-family: var(--co-font-serif);
+    font-size: clamp(3.5rem, 6vw, 6rem);
+    line-height: 1.1;
+    margin-bottom: 2rem;
+}
+
+.co-statement {
+    font-family: var(--co-font-sans);
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #555;
+    max-width: 450px;
+}
+
+.co-hero-img-wrap {
+    flex: 1.2;
+    height: 70vh;
+    position: relative;
+    clip-path: polygon(0 100%, 100% 100%, 100% 100%, 0 100%); /* Initial state for reveal */
+    overflow: hidden;
+}
+
+.co-hero-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: scale(1.1); /* For subtle mouse parallax */
+}
+
+.co-floating-btn {
+    position: absolute;
+    bottom: -40px;
+    left: -40px;
+    width: 140px;
+    height: 140px;
+    background-color: var(--co-champagne);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    color: var(--co-ivory);
+    font-family: var(--co-font-sans);
+    font-size: 0.8rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    transition: transform 0.4s ease, background-color 0.4s ease;
+    z-index: 3;
+}
+
+.co-floating-btn:hover {
+    transform: scale(1.05);
+    background-color: var(--co-charcoal);
+}
+
+/* 02 - INTERACTIVE CHOICES */
+.co-choices {
+    padding: 150px 5%;
+    position: relative;
+    background-color: #fff;
+}
+
+.co-choices-header {
+    margin-bottom: 4rem;
+}
+
+.co-choices-header h2 {
+    font-family: var(--co-font-sans);
+    font-size: 0.85rem;
+    letter-spacing: 0.2em;
+    color: var(--co-charcoal);
+}
+
+.co-choices-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.co-choice-item {
+    display: flex;
+    align-items: baseline;
+    padding: 3rem 0;
+    border-bottom: 1px solid rgba(30, 30, 28, 0.1);
+    cursor: pointer;
+    position: relative;
+}
+
+.co-choice-item:first-child {
+    border-top: 1px solid rgba(30, 30, 28, 0.1);
+}
+
+.co-choice-num {
+    font-family: var(--co-font-serif);
+    font-size: 2rem;
+    color: var(--co-champagne);
+    width: 100px;
+    transition: color 0.4s ease;
+}
+
+.co-choice-content h3 {
+    font-family: var(--co-font-serif);
+    font-size: clamp(2.5rem, 4vw, 4rem);
+    transition: color 0.4s ease, transform 0.4s ease;
+}
+
+.co-choice-details {
+    height: 0;
+    overflow: hidden;
+    opacity: 0;
+    margin-top: 1rem;
+    max-width: 500px;
+}
+
+.co-choice-details p {
+    font-family: var(--co-font-sans);
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #666;
+    margin-bottom: 1rem;
+}
+
+.co-choice-link {
+    font-family: var(--co-font-sans);
+    font-size: 0.9rem;
+    letter-spacing: 0.1em;
+    color: var(--co-charcoal);
+    text-decoration: none;
+    text-transform: uppercase;
+    border-bottom: 1px solid var(--co-charcoal);
+    padding-bottom: 2px;
+    transition: color 0.3s ease, border-color 0.3s ease;
+}
+
+.co-choice-link:hover {
+    color: var(--co-champagne);
+    border-color: var(--co-champagne);
+}
+
+.co-choice-item:hover .co-choice-content h3 {
+    transform: translateX(10px);
+}
+
+.co-cursor-img-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 250px;
+    aspect-ratio: 3/4;
+    pointer-events: none;
+    z-index: 100;
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.8);
+    border-radius: 4px;
+    overflow: hidden;
+    transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+.co-cursor-img-container.active {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+}
+
+.co-cursor-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* 03 - STUDIO (Contact Form) */
+.co-studio {
+    display: flex;
+    padding: 150px 5%;
+    gap: 10%;
+    background-color: var(--co-ivory);
+}
+
+.co-studio-left {
+    flex: 1;
+    max-width: 400px;
+}
+
+.co-studio-heading {
+    font-family: var(--co-font-serif);
+    font-size: clamp(2.5rem, 4vw, 3.5rem);
+    line-height: 1.2;
+    margin-bottom: 3rem;
+}
+
+.co-studio-info p {
+    font-family: var(--co-font-sans);
+    font-size: 1.1rem;
+    color: var(--co-charcoal);
+    margin-bottom: 0.5rem;
+}
+
+.co-response-time {
+    margin-top: 2rem;
+    font-size: 0.9rem !important;
+    color: #777 !important;
+    font-style: italic;
+}
+
+.co-studio-right {
+    flex: 1.2;
+}
+
+.co-form {
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+}
+
+.co-form-group {
+    position: relative;
+    padding-top: 1.5rem;
+}
+
+.co-form-group input,
+.co-form-group textarea {
+    width: 100%;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid rgba(30, 30, 28, 0.2);
+    padding: 0.5rem 0;
+    font-family: var(--co-font-sans);
+    font-size: 1.1rem;
+    color: var(--co-charcoal);
+    resize: none;
+    outline: none;
+}
+
+.co-form-group label {
+    position: absolute;
+    top: 2rem;
+    left: 0;
+    font-family: var(--co-font-sans);
+    font-size: 1.1rem;
+    color: #777;
+    pointer-events: none;
+    transition: 0.3s ease all;
+}
+
+.co-form-group input:focus ~ label,
+.co-form-group input:not(:placeholder-shown) ~ label,
+.co-form-group textarea:focus ~ label,
+.co-form-group textarea:not(:placeholder-shown) ~ label {
+    top: 0;
+    font-size: 0.8rem;
+    color: var(--co-champagne);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+}
+
+.co-form-line {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 1px;
+    background-color: var(--co-charcoal);
+    transition: width 0.4s ease;
+}
+
+.co-form-group input:focus ~ .co-form-line,
+.co-form-group textarea:focus ~ .co-form-line {
+    width: 100%;
+}
+
+.co-submit-btn {
+    align-self: flex-start;
+    background: transparent;
+    border: none;
+    font-family: var(--co-font-serif);
+    font-size: 2rem;
+    color: var(--co-charcoal);
+    cursor: pointer;
+    padding: 0;
+    margin-top: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    transition: color 0.3s ease;
+}
+
+.co-submit-btn:hover {
+    color: var(--co-champagne);
+}
+
+/* 04 - IMMERSIVE CLOSING */
+.co-closing {
+    position: relative;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.co-closing-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+}
+
+.co-closing-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: scale(1); /* GSAP will scale this up */
+}
+
+.co-closing-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(30, 30, 28, 0.4);
+}
+
+.co-closing-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    color: var(--co-ivory);
+    width: 100%;
+    max-width: 600px;
+    padding: 0 5%;
+}
+
+.co-closing-heading {
+    font-family: var(--co-font-serif);
+    font-size: clamp(3rem, 5vw, 5rem);
+    margin-bottom: 3rem;
+}
+
+.co-newsletter {
+    display: flex;
+    border-bottom: 1px solid rgba(248, 246, 241, 0.5);
+    margin-bottom: 4rem;
+}
+
+.co-newsletter input {
+    flex: 1;
+    background: transparent;
+    border: none;
+    padding: 1rem 0;
+    color: var(--co-ivory);
+    font-family: var(--co-font-sans);
+    font-size: 1.1rem;
+    outline: none;
+}
+
+.co-newsletter input::placeholder {
+    color: rgba(248, 246, 241, 0.7);
+}
+
+.co-newsletter button {
+    background: transparent;
+    border: none;
+    color: var(--co-ivory);
+    font-family: var(--co-font-sans);
+    font-size: 0.9rem;
+    letter-spacing: 0.1em;
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: color 0.3s ease;
+}
+
+.co-newsletter button:hover {
+    color: var(--co-champagne);
+}
+
+.co-closing-social {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.co-closing-social a {
+    color: var(--co-ivory);
+    text-decoration: none;
+    font-family: var(--co-font-sans);
+    font-size: 0.9rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    transition: color 0.3s ease;
+}
+
+.co-closing-social a:hover {
+    color: var(--co-champagne);
+}
+
+.co-closing-bg-text {
+    position: absolute;
+    bottom: -5vw;
+    left: 50%;
+    transform: translateX(-50%);
+    font-family: var(--co-font-serif);
+    font-size: 25vw;
+    color: rgba(248, 246, 241, 0.1);
+    white-space: nowrap;
+    z-index: 1;
+    pointer-events: none;
+}
+
+/* 05 - FIND US (Map) */
+.co-map {
+    padding: 150px 5%;
+    background-color: #fff;
+}
+
+.co-map-header {
+    margin-bottom: 4rem;
+}
+
+.co-map-header h2 {
+    font-family: var(--co-font-sans);
+    font-size: 0.85rem;
+    letter-spacing: 0.2em;
+    color: var(--co-charcoal);
+}
+
+.co-map-container {
+    display: flex;
+    gap: 5%;
+    align-items: center;
+}
+
+.co-map-info {
+    flex: 1;
+}
+
+.co-map-info h3 {
+    font-family: var(--co-font-serif);
+    font-size: clamp(2rem, 3vw, 3rem);
+    margin-bottom: 1.5rem;
+}
+
+.co-map-info p {
+    font-family: var(--co-font-sans);
+    font-size: 1.1rem;
+    color: #555;
+    margin-bottom: 0.5rem;
+}
+
+.co-map-link {
+    display: inline-block;
+    margin-top: 2rem;
+    font-family: var(--co-font-sans);
+    font-size: 0.9rem;
+    letter-spacing: 0.1em;
+    color: var(--co-charcoal);
+    text-decoration: none;
+    text-transform: uppercase;
+    border-bottom: 1px solid var(--co-charcoal);
+    padding-bottom: 2px;
+    transition: color 0.3s ease, border-color 0.3s ease;
+}
+
+.co-map-link:hover {
+    color: var(--co-champagne);
+    border-color: var(--co-champagne);
+}
+
+.co-map-embed {
+    flex: 2;
+    height: 450px;
+    background: #f0f0f0;
+    position: relative;
+    overflow: hidden;
+}
+
+.co-map-embed iframe {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    filter: grayscale(100%) contrast(1.1) opacity(0.8);
+    transition: filter 0.5s ease;
+}
+
+.co-map-embed iframe:hover {
+    filter: grayscale(0%) contrast(1) opacity(1);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .co-hero {
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+        gap: 3rem;
+        padding-top: 150px;
+    }
+    .co-floating-btn {
+        bottom: -20px;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+    .co-floating-btn:hover {
+        transform: translateX(-50%) scale(1.05);
+    }
+    .co-studio {
+        flex-direction: column;
+        gap: 4rem;
+    }
+    .co-choices-list .co-choice-item {
+        flex-direction: column;
+    }
+    .co-choice-num {
+        margin-bottom: 1rem;
+    }
+    .co-cursor-img-container {
+        display: none; /* Disable cursor image on mobile */
+    }
+    .co-map-container {
+        flex-direction: column;
+        gap: 3rem;
+    }
+    .co-map-info > * {
+        opacity: 1 !important;
+        transform: none !important;
+    }
+    .co-map-embed {
+        flex: none;
+        width: 100%;
+        height: 350px;
+        clip-path: none !important;
+    }
+}

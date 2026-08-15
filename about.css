@@ -1,0 +1,564 @@
+/* about.css - Editorial Brand Story Styles */
+
+:root {
+    --ab-ivory: #F7F3ED;
+    --ab-charcoal: #1E1E1C;
+    --ab-champagne: #C9AA7A;
+    --ab-blush: #E8D5CF;
+    --ab-font-serif: 'Playfair Display', serif;
+    --ab-font-sans: 'Jost', sans-serif;
+}
+
+body {
+    background-color: var(--ab-ivory);
+    color: var(--ab-charcoal);
+    overflow-x: hidden;
+}
+
+/* 01 — CINEMATIC BRAND HERO */
+.ab-hero {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    padding-top: 100px; /* Account for header */
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+}
+.ab-hero-bg-text {
+    position: absolute;
+    top: 50%;
+    left: 10%;
+    transform: translateY(-50%);
+    font-family: var(--ab-font-serif);
+    font-size: 25vw;
+    color: var(--ab-charcoal);
+    opacity: 0.04;
+    white-space: nowrap;
+    z-index: 1;
+    pointer-events: none;
+}
+.ab-hero-container {
+    width: 90%;
+    max-width: 1600px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 2;
+    position: relative;
+    gap: 5vw;
+}
+.ab-hero-content {
+    flex: 1;
+    max-width: 600px;
+}
+.ab-eyebrow {
+    font-family: var(--ab-font-sans);
+    font-size: 0.85rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    display: block;
+    margin-bottom: 2rem;
+}
+.ab-h1 {
+    font-family: var(--ab-font-serif);
+    font-size: clamp(3rem, 6vw, 6rem);
+    line-height: 1.1;
+    margin-bottom: 2rem;
+    font-weight: 400;
+}
+.ab-line {
+    display: block;
+    overflow: hidden;
+}
+.ab-line-inner {
+    display: block;
+}
+.ab-hero-p {
+    font-family: var(--ab-font-sans);
+    font-size: 1.25rem;
+    line-height: 1.6;
+    color: #444;
+}
+.ab-hero-img-wrap {
+    flex: 1;
+    height: 80vh;
+    position: relative;
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+    overflow: hidden;
+}
+.ab-hero-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: scale(1.1);
+}
+.ab-est-label {
+    position: absolute;
+    bottom: 2rem;
+    left: -2rem;
+    transform: rotate(-90deg);
+    transform-origin: left bottom;
+    font-family: var(--ab-font-sans);
+    font-size: 0.75rem;
+    letter-spacing: 0.2em;
+    color: #fff;
+    mix-blend-mode: difference;
+}
+.ab-scroll-indicator {
+    position: absolute;
+    bottom: 2rem;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 1px;
+    height: 60px;
+    background: rgba(30,30,28,0.2);
+    z-index: 3;
+}
+.ab-scroll-dot {
+    width: 5px;
+    height: 5px;
+    background: var(--ab-charcoal);
+    border-radius: 50%;
+    transform: translateX(-2px);
+    animation: scrollDrop 2s infinite cubic-bezier(0.65, 0, 0.35, 1);
+}
+@keyframes scrollDrop {
+    0% { transform: translate(-2px, 0); opacity: 0; }
+    50% { opacity: 1; }
+    100% { transform: translate(-2px, 60px); opacity: 0; }
+}
+
+/* 02 — OUR PHILOSOPHY */
+.ab-philosophy {
+    padding: 150px 0;
+    background: var(--ab-ivory);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+}
+.ab-phil-container {
+    width: 90%;
+    max-width: 1400px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 5vw;
+}
+.ab-phil-left {
+    flex: 1.2;
+    padding-right: 2rem;
+}
+.ab-phil-right {
+    flex: 1;
+    position: relative;
+    display: flex;
+    justify-content: center;
+}
+.ab-phil-eyebrow {
+    font-family: var(--ab-font-sans);
+    font-size: 0.85rem;
+    letter-spacing: 0.2em;
+    margin-bottom: 2rem;
+    display: block;
+    color: #666;
+}
+.ab-phil-statement {
+    font-family: var(--ab-font-serif);
+    font-size: clamp(3rem, 5vw, 5.5rem);
+    line-height: 1.1;
+    margin-bottom: 4rem;
+    color: var(--ab-charcoal);
+    font-weight: 400;
+}
+.ab-phil-line-mask {
+    display: block;
+    overflow: hidden;
+}
+.ab-phil-text-line {
+    display: block;
+}
+.ab-phil-body {
+    display: flex;
+    align-items: stretch;
+    gap: 2rem;
+    max-width: 500px;
+}
+.ab-phil-line {
+    width: 1px;
+    background: var(--ab-champagne);
+    transform-origin: top;
+}
+.ab-phil-text-block {
+    padding-bottom: 1rem;
+}
+.ab-phil-num {
+    font-family: var(--ab-font-serif);
+    font-size: 1.5rem;
+    color: var(--ab-champagne);
+    display: block;
+    margin-bottom: 1rem;
+}
+.ab-phil-text-block p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #555;
+}
+.ab-phil-img-wrap {
+    width: 100%;
+    max-width: 500px;
+    aspect-ratio: 4/5;
+    position: relative;
+    clip-path: polygon(0 100%, 100% 100%, 100% 100%, 0 100%);
+    overflow: hidden;
+}
+.ab-phil-img-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: scale(1.1);
+}
+.ab-phil-circle-spin {
+    position: absolute;
+    bottom: -15%;
+    left: -15%;
+    width: 250px;
+    height: 250px;
+    z-index: 2;
+    animation: spinSlow 15s linear infinite;
+}
+.ab-phil-circle-text {
+    font-family: var(--ab-font-sans);
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    fill: var(--ab-charcoal);
+}
+@keyframes spinSlow {
+    100% { transform: rotate(360deg); }
+}
+
+/* 03 — WHAT WE BELIEVE (Pinned Horizontal) */
+.ab-beliefs-wrapper {
+    height: 100vh;
+    background: var(--ab-charcoal);
+    color: var(--ab-ivory);
+    overflow: hidden;
+    position: relative;
+}
+.ab-beliefs {
+    display: flex;
+    height: 100vh;
+    width: 300vw;
+}
+.ab-panel {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    padding: 0 10%;
+    box-sizing: border-box;
+}
+.ab-panel-num {
+    position: absolute;
+    top: 10%;
+    right: 10%;
+    left: auto;
+    font-family: var(--ab-font-serif);
+    font-size: 25vw;
+    opacity: 0.04;
+    line-height: 1;
+    pointer-events: none;
+    z-index: 0;
+}
+.ab-panel-img-wrap {
+    width: 35vw;
+    max-width: 450px;
+    aspect-ratio: 3/4;
+    overflow: hidden;
+    margin-right: 5vw;
+    flex-shrink: 0;
+}
+.ab-panel-img-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: grayscale(0.5);
+    transition: filter 0.5s ease;
+}
+.ab-panel.active .ab-panel-img-wrap img {
+    filter: grayscale(0);
+}
+.ab-panel-content {
+    flex: 1;
+    max-width: 400px;
+    position: relative;
+    z-index: 2;
+}
+.ab-panel-content h2 {
+    font-family: var(--ab-font-serif);
+    font-size: clamp(3rem, 5vw, 4.5rem);
+    margin-bottom: 1.5rem;
+}
+.ab-panel-content p {
+    font-size: 1.2rem;
+    line-height: 1.6;
+    color: #ccc;
+}
+.ab-panel-divider {
+    position: absolute;
+    right: 0;
+    top: 20%;
+    height: 60%;
+    width: 1px;
+    background: rgba(247,243,237,0.1);
+}
+
+/* 04 — THE STACKLY PROCESS (Vertical Timeline) */
+.ab-process {
+    padding: 150px 0;
+    background: var(--ab-ivory);
+}
+.ab-process-header {
+    text-align: center;
+    margin-bottom: 120px;
+}
+.ab-process-header h2 {
+    font-family: var(--ab-font-serif);
+    font-size: clamp(2.5rem, 5vw, 4.5rem);
+}
+.ab-v-timeline-wrapper {
+    position: relative;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 50px 0;
+}
+.ab-v-line-base {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 1px;
+    height: 100%;
+    background: rgba(30,30,28,0.1);
+}
+.ab-v-line-active {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 1px;
+    height: 0;
+    background: var(--ab-charcoal);
+    z-index: 2;
+}
+.ab-v-stage {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 150px;
+    position: relative;
+    z-index: 3;
+}
+.ab-v-stage:last-child {
+    margin-bottom: 0;
+}
+.ab-v-stage-content, .ab-v-stage-img {
+    width: 42%;
+}
+.ab-v-stage-content.left { text-align: right; padding-right: 2rem; }
+.ab-v-stage-content.right { text-align: left; padding-left: 2rem; }
+.ab-v-stage-img.left { display: flex; justify-content: flex-end; padding-right: 2rem; }
+.ab-v-stage-img.right { display: flex; justify-content: flex-start; padding-left: 2rem; }
+
+.ab-v-stage-dot {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%) scale(0);
+    width: 16px;
+    height: 16px;
+    background: var(--ab-ivory);
+    border: 2px solid var(--ab-charcoal);
+    border-radius: 50%;
+    z-index: 4;
+}
+.ab-v-num {
+    font-family: var(--ab-font-serif);
+    font-size: 1.5rem;
+    color: var(--ab-champagne);
+    margin-bottom: 1rem;
+}
+.ab-v-stage-content h3 {
+    font-family: var(--ab-font-serif);
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    color: var(--ab-charcoal);
+}
+.ab-v-stage-content p {
+    font-size: 1.1rem;
+    color: #666;
+    line-height: 1.6;
+}
+.ab-v-img-wrap {
+    width: 100%;
+    max-width: 400px;
+    aspect-ratio: 4/5;
+    overflow: hidden;
+    clip-path: polygon(0 100%, 100% 100%, 100% 100%, 0 100%);
+}
+.ab-v-img-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: scale(1.1);
+}
+
+@media (max-width: 768px) {
+    .ab-v-line-base, .ab-v-line-active, .ab-v-stage-dot { display: none; }
+    .ab-v-stage { flex-direction: column !important; margin-bottom: 80px; }
+    .ab-v-stage-content, .ab-v-stage-img { width: 100%; padding: 0 !important; text-align: center !important; }
+    .ab-v-stage-img { justify-content: center !important; margin-top: 2rem; }
+}
+
+/* 05 — FINAL BRAND STATEMENT */
+.ab-final {
+    position: relative;
+    min-height: 100vh;
+    padding: 150px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+    color: var(--ab-ivory);
+}
+.ab-final-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 1;
+}
+.ab-final-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(30,30,28,0.7);
+    z-index: 2;
+}
+.ab-final-bg-text {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    font-family: var(--ab-font-luxury);
+    font-size: 30vw;
+    color: rgba(255,255,255,0.03);
+    white-space: nowrap;
+    z-index: 3;
+    pointer-events: none;
+}
+.ab-final-content {
+    position: relative;
+    z-index: 4;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3rem;
+}
+.ab-final-h2 {
+    font-family: var(--ab-font-serif);
+    font-size: clamp(3rem, 6vw, 6rem);
+    line-height: 1.1;
+    font-weight: 400;
+}
+.ab-f-line {
+    display: block;
+    overflow: hidden;
+}
+.ab-f-line-inner {
+    display: block;
+}
+.ab-final-content p {
+    font-size: 1.25rem;
+    max-width: 500px;
+    color: #ddd;
+}
+.ab-magnetic-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    background: var(--ab-ivory);
+    color: var(--ab-charcoal);
+    text-decoration: none;
+    font-size: 0.85rem;
+    letter-spacing: 0.1em;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+.ab-magnetic-btn:hover {
+    background: #fff;
+}
+.ab-final-footer {
+    position: absolute;
+    bottom: 2rem;
+    width: 100%;
+    text-align: center;
+    z-index: 4;
+    font-family: var(--ab-font-sans);
+    font-size: 0.75rem;
+    letter-spacing: 0.2em;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 900px) {
+    .ab-hero { height: auto; min-height: 100vh; padding-top: 120px; padding-bottom: 60px; }
+    .ab-hero-container { flex-direction: column; margin-top: 0; text-align: center; gap: 3rem; }
+    .ab-h1 { font-size: clamp(2.5rem, 10vw, 4rem); margin-bottom: 1rem; }
+    .ab-hero-p { margin: 0 auto; }
+    .ab-hero-img-wrap { width: 100%; height: 50vh; }
+    .ab-philosophy { height: auto; padding: 100px 0; overflow: visible; }
+    .ab-phil-container { flex-direction: column; text-align: center; gap: 3rem; }
+    .ab-phil-left { padding-right: 0; align-items: center; }
+    .ab-phil-statement { font-size: clamp(2rem, 8vw, 2.5rem); margin-bottom: 2rem; }
+    .ab-phil-img-wrap { position: relative; width: 100%; height: 50vh; margin-top: 3rem; right: auto; top: auto; }
+    .ab-phil-body { margin-left: 0; }
+    .ab-beliefs { width: 100%; flex-direction: column; height: auto; }
+    .ab-beliefs-wrapper { height: auto; overflow: visible; }
+    .ab-panel { width: 100%; height: auto; padding: 100px 5%; flex-direction: column; text-align: center; }
+    .ab-panel-img-wrap {
+    width: 35vw;
+    max-width: 450px;
+    aspect-ratio: 3/4;
+    overflow: hidden;
+    margin-right: 5vw;
+    flex-shrink: 0;
+}
+    .ab-panel-divider { display: none; }
+    .ab-timeline-items { flex-direction: column; gap: 3rem; }
+    .ab-stage { width: 100%; opacity: 1; }
+    .ab-stage-dot, .ab-timeline-line-base, .ab-timeline-line-active { display: none; }
+    .ab-stage:nth-child(even) .ab-stage-img { position: relative; top: 0; }
+}
+
+
+
+
+
+
+
+
+
+

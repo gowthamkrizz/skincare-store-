@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard | STACKLY Premium Beauty</title>
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Styles -->
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+  <div class="dashboard-layout">
+    
+    <!-- Mobile Header -->
+    <div class="mobile-header">
+      <a href="index.html" class="mobile-logo">
+        <img src="stackly logo.webp" alt="STACKLY">
+      </a>
+      <button class="mobile-menu-btn" id="mobileMenuBtn">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+    
+    <!-- Sidebar Overlay -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+    
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <a href="index.html">
+          <img src="stackly logo.webp" alt="STACKLY Logo">
+        </a>
+        <button class="close-sidebar-btn" id="closeAdminSidebarBtn" aria-label="Close menu">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      
+      <ul class="nav-links">
+        <li class="nav-item">
+          <a href="#" class="nav-link active" data-target="section-admin-dashboard">
+            <i class="fa-solid fa-chart-pie"></i> Dashboard
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="#" class="nav-link" data-target="section-admin-orders">
+            <i class="fa-solid fa-clipboard-list"></i> Orders
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="#" class="nav-link" data-target="section-admin-products">
+            <i class="fa-solid fa-box"></i> Products
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="#" class="nav-link" data-target="section-admin-customers">
+            <i class="fa-solid fa-users"></i> Customers
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="#" class="nav-link" data-target="section-admin-analytics">
+            <i class="fa-solid fa-chart-line"></i> Analytics
+          </a>
+        </li>
+      </ul>
+      
+      <div class="sidebar-footer">
+        <a href="login.html" class="nav-link">
+          <i class="fa-solid fa-right-from-bracket"></i> Logout
+        </a>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <header class="top-header fade-in">
+        <h1 class="page-title" id="dashboard-title">Store Overview</h1>
+        <div class="user-profile">
+          <span style="font-weight: 500; font-size: 0.9rem;" id="user-email">admin@stackly.com</span>
+          <div class="user-avatar" id="user-avatar" style="background-color: #2A2A2A;">A</div>
+        </div>
+      </header>
+
+      <!-- Dashboard Overview -->
+      <div id="section-admin-dashboard" class="dashboard-section-content fade-in">
+        
+        <!-- Alerts -->
+        <div class="alert-box fade-in delay-1">
+          <i class="fa-solid fa-triangle-exclamation alert-icon"></i>
+          <div>
+            <strong>Low Inventory Alert:</strong> Hydrating Night Cream is running critically low (4 remaining).
+          </div>
+          <div class="pulse-dot"></div>
+        </div>
+
+        <div class="cards-grid delay-2">
+        <div class="metric-card">
+          <div class="metric-icon"><i class="fa-solid fa-sack-dollar"></i></div>
+          <div class="metric-details">
+            <p>Total Revenue</p>
+            <h3 class="counter" data-target="24500" data-prefix="$">0</h3>
+          </div>
+        </div>
+        
+        <div class="metric-card">
+          <div class="metric-icon"><i class="fa-solid fa-cart-shopping"></i></div>
+          <div class="metric-details">
+            <p>New Orders</p>
+            <h3 class="counter" data-target="48">0</h3>
+          </div>
+        </div>
+        
+        <div class="metric-card">
+          <div class="metric-icon"><i class="fa-solid fa-users-viewfinder"></i></div>
+          <div class="metric-details">
+            <p>Active Visitors</p>
+            <h3 class="counter" data-target="156">0</h3>
+          </div>
+        </div>
+      </div>
+
+      <div class="dashboard-section fade-in delay-2">
+        <div class="section-header">
+          <h2 class="section-title">Recent Transactions</h2>
+          <a href="404.html" class="view-all">View All</a>
+        </div>
+        
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Order ID</th>
+              <th>Customer</th>
+              <th>Date</th>
+              <th>Amount</th>
+              <th>Status</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>#ORD-4592</td>
+              <td>Emma Thompson</td>
+              <td>Today, 10:45 AM</td>
+              <td>$120.50</td>
+              <td><span class="status-badge status-pending">Processing</span></td>
+              <td><a href="404.html" style="color: var(--primary-color);">Manage</a></td>
+            </tr>
+            <tr>
+              <td>#ORD-4591</td>
+              <td>Liam Patel</td>
+              <td>Today, 09:12 AM</td>
+              <td>$45.00</td>
+              <td><span class="status-badge status-shipped">Shipped</span></td>
+              <td><a href="404.html" style="color: var(--primary-color);">Manage</a></td>
+            </tr>
+            <tr>
+              <td>#ORD-4590</td>
+              <td>Olivia Garcia</td>
+              <td>Yesterday</td>
+              <td>$210.00</td>
+              <td><span class="status-badge status-completed">Completed</span></td>
+              <td><a href="404.html" style="color: var(--primary-color);">Manage</a></td>
+            </tr>
+            <tr>
+              <td>#ORD-4589</td>
+              <td>Sarah Jenkins</td>
+              <td>Yesterday</td>
+              <td>$145.00</td>
+              <td><span class="status-badge status-completed">Completed</span></td>
+              <td><a href="404.html" style="color: var(--primary-color);">Manage</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      </div> <!-- End Overview -->
+
+      <!-- Orders Section -->
+      <div id="section-admin-orders" class="dashboard-section-content d-none">
+        <div class="dashboard-section slide-in-right">
+          <div class="section-header">
+            <h2 class="section-title">Manage Orders</h2>
+            <button class="btn-outline btn-sm" onclick="window.location.href='404.html'">Export CSV</button>
+          </div>
+          <table class="data-table fade-in delay-1">
+            <thead>
+              <tr>
+                <th>Order ID</th>
+                <th>Customer</th>
+                <th>Date</th>
+                <th>Status</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>#ORD-4592</td><td>Emma Thompson</td><td>Today, 10:45 AM</td>
+                <td><span class="status-badge status-pending">Processing</span></td>
+                <td><button class="btn-sm" onclick="window.location.href='404.html'">Fulfill</button></td>
+              </tr>
+              <tr>
+                <td>#ORD-4591</td><td>Liam Patel</td><td>Today, 09:12 AM</td>
+                <td><span class="status-badge status-shipped">Shipped</span></td>
+                <td><button class="btn-outline btn-sm" onclick="window.location.href='404.html'">View</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Products Section -->
+      <div id="section-admin-products" class="dashboard-section-content d-none">
+        <div style="margin-bottom: 1.5rem; display: flex; justify-content: space-between; align-items: center;" class="slide-in-right delay-1">
+          <div>
+            <h2 class="section-title">Inventory</h2>
+            <p style="color: var(--text-gray);">Manage your store catalog</p>
+          </div>
+          <button class="btn-sm" onclick="window.location.href='404.html'">+ Add Product</button>
+        </div>
+        
+        <div class="product-grid">
+          <div class="product-card scale-up delay-2">
+            <img src="assets/images/prod-1.webp" alt="Product" class="product-img">
+            <div class="product-info">
+              <h3 class="product-title">Radiance Serum</h3>
+              <div class="product-actions">
+                <span class="product-price">Stock: 45</span>
+                <button class="btn-outline btn-sm" onclick="window.location.href='404.html'">Edit</button>
+              </div>
+            </div>
+          </div>
+          
+          <div class="product-card scale-up delay-3">
+            <img src="assets/images/prod-2.webp" alt="Product" class="product-img">
+            <div class="product-info">
+              <h3 class="product-title">Hydrating Night Cream</h3>
+              <div class="product-actions">
+                <span class="product-price" style="color: #d97706;">Stock: 4 (Low)</span>
+                <button class="btn-outline btn-sm" onclick="window.location.href='404.html'">Edit</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Customers Section -->
+      <div id="section-admin-customers" class="dashboard-section-content d-none">
+        <div class="dashboard-section slide-in-right">
+          <div class="section-header">
+            <h2 class="section-title">Customer Directory</h2>
+          </div>
+          <table class="data-table fade-in delay-1">
+            <thead>
+              <tr>
+                <th>Customer</th>
+                <th>Email</th>
+                <th>Joined</th>
+                <th>Total Spent</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td style="display: flex; align-items: center; gap: 0.75rem;">
+                  <div class="user-avatar" style="width:32px;height:32px;font-size:0.9rem;">E</div>
+                  <strong>Emma Thompson</strong>
+                </td>
+                <td>emma@example.com</td>
+                <td>Jan 2026</td>
+                <td>$1,240.00</td>
+              </tr>
+              <tr>
+                <td style="display: flex; align-items: center; gap: 0.75rem;">
+                  <div class="user-avatar" style="width:32px;height:32px;font-size:0.9rem;">L</div>
+                  <strong>Liam Patel</strong>
+                </td>
+                <td>liam@example.com</td>
+                <td>Mar 2026</td>
+                <td>$345.50</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      
+      <!-- Analytics Section -->
+      <div id="section-admin-analytics" class="dashboard-section-content d-none">
+        <div class="dashboard-section slide-in-right">
+          <div class="section-header">
+            <h2 class="section-title">Sales Growth (Last 6 Months)</h2>
+          </div>
+          
+          <div class="css-chart fade-in delay-2">
+            <div class="bar-wrapper">
+              <div class="bar" data-height="30%"></div>
+              <span class="bar-label">Mar</span>
+            </div>
+            <div class="bar-wrapper">
+              <div class="bar" data-height="45%"></div>
+              <span class="bar-label">Apr</span>
+            </div>
+            <div class="bar-wrapper">
+              <div class="bar" data-height="60%"></div>
+              <span class="bar-label">May</span>
+            </div>
+            <div class="bar-wrapper">
+              <div class="bar" data-height="50%"></div>
+              <span class="bar-label">Jun</span>
+            </div>
+            <div class="bar-wrapper">
+              <div class="bar" data-height="85%"></div>
+              <span class="bar-label">Jul</span>
+            </div>
+            <div class="bar-wrapper">
+              <div class="bar" data-height="100%"></div>
+              <span class="bar-label">Aug</span>
+            </div>
+          </div>
+          
+        </div>
+      </div>
+
+    </main>
+  </div>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>

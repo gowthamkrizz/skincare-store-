@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STACKLY | Premium Beauty & Cosmetics</title>
+    <meta name="description" content="Discover premium beauty and skincare products at STACKLY.">
+    <link rel="stylesheet" href="styles4.css?v=3">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Great+Vibes&display=swap" rel="stylesheet">
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Feather Icons for lightweight SVGs -->
+    <script src="https://unpkg.com/feather-icons"></script>
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="marquee">
+            <div class="marquee-content">
+                <span>Free shipping on orders over $50</span>
+                <span class="marquee-dot">&bull;</span>
+                <span>Cruelty-free &amp; Vegan</span>
+                <span class="marquee-dot">&bull;</span>
+                <span>10% off your first order with code GLOW10</span>
+                <span class="marquee-dot">&bull;</span>
+                <span>Free shipping on orders over $50</span>
+                <span class="marquee-dot">&bull;</span>
+                <span>Cruelty-free &amp; Vegan</span>
+                <span class="marquee-dot">&bull;</span>
+                <span>10% off your first order with code GLOW10</span>
+                <span class="marquee-dot">&bull;</span>
+                <span>Free shipping on orders over $50</span>
+                <span class="marquee-dot">&bull;</span>
+                <span>Cruelty-free &amp; Vegan</span>
+                <span class="marquee-dot">&bull;</span>
+                <span>10% off your first order with code GLOW10</span>
+                <span class="marquee-dot">&bull;</span>
+                <span>Free shipping on orders over $50</span>
+                <span class="marquee-dot">&bull;</span>
+                <span>Cruelty-free &amp; Vegan</span>
+                <span class="marquee-dot">&bull;</span>
+                <span>10% off your first order with code GLOW10</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+            <div class="mobile-menu-toggle" id="mobileMenuBtn">
+                <i data-feather="menu"></i>
+            </div>
+            <a href="index.html" class="logo"><img src="stackly logo.webp" alt="Stackly" style="height: 50px; min-height: 0; width: auto; background-color: transparent; object-fit: contain;"></a>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html" class="active">HOME</a></li>
+                    <li><a href="shop.html">SHOP</a></li>
+                    <li><a href="collections.html">COLLECTIONS</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <a href="404.html" aria-label="Search"><i data-feather="search"></i></a>
+                <button class="cart-btn" aria-label="Cart" onclick="window.location.href='404.html'">
+                    <i data-feather="shopping-bag"></i>
+                    <span class="cart-count">0</span>
+                </button>
+                <a href="login.html" class="btn-login">Login</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-nav-overlay" id="mobileNavOverlay"></div>
+    <div class="mobile-nav" id="mobileNav">
+        <div class="mobile-nav-header nav-item-animate">
+            <button class="close-btn" id="closeMobileNav"><i data-feather="x"></i></button>
+        </div>
+        <ul class="mobile-nav-links">
+            <li class="nav-item-animate"><a href="index.html" class="active">HOME</a></li>
+            <li class="nav-item-animate"><a href="shop.html">SHOP</a></li>
+            <li class="nav-item-animate"><a href="collections.html">COLLECTIONS</a></li>
+            <li class="nav-item-animate"><a href="about.html">ABOUT</a></li>
+            <li class="nav-item-animate"><a href="contact.html">CONTACT</a></li>
+        </ul>
+        <div class="mobile-nav-footer nav-item-animate">
+            <a href="login.html" class="btn btn-primary mobile-login-btn">
+                <i data-feather="user"></i> Login
+            </a>
+        </div>
+    </div>
+
+    <!-- Cart Drawer -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <div class="cart-drawer" id="cartDrawer">
+        <div class="cart-header">
+            <h2>Your Cart</h2>
+            <button class="close-btn" id="closeCart"><i data-feather="x"></i></button>
+        </div>
+        <div class="cart-items" id="cartItemsContainer">
+            <p class="empty-cart-msg">Your cart is currently empty.</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Subtotal</span>
+                <span id="cartSubtotal">$0.00</span>
+            </div>
+            <button class="checkout-btn">Checkout</button>
+        </div>
+    </div>
+
+    <!-- Luxury Hero Section -->
+    <section class="hero luxury-hero" id="heroSection">
+        <!-- Background Elements -->
+        <div class="hero-bg-shape shape-1"></div>
+        <div class="hero-bg-shape shape-2"></div>
+        
+        <!-- Drifting Petals -->
+        <div class="petals-container" id="petalsContainer"></div>
+
+        <div class="hero-content-wrapper">
+            <!-- Left Typography -->
+            <div class="hero-text-block">
+                <span class="hero-eyebrow gs-reveal">PURE &bull; NATURAL &bull; EFFECTIVE</span>
+                <h1 class="hero-title">
+                    <div class="line-wrapper"><span class="line-reveal">RADIANCE THAT</span></div>
+                    <div class="line-wrapper"><span class="line-reveal">FEELS LIKE</span></div>
+                    <div class="line-wrapper"><span class="line-reveal">YOU</span></div>
+                </h1>
+                <p class="hero-description gs-reveal">
+                    Discover luxurious skincare crafted with nourishing ingredients for naturally glowing, healthy-looking skin.
+                </p>
+                <div class="hero-cta gs-reveal">
+                    <a href="404.html" class="btn btn-luxury magnetic-btn">SHOP COLLECTION</a>
+                    <a href="404.html" class="btn-link magnetic-btn">EXPLORE OUR STORY &rarr;</a>
+                </div>
+            </div>
+
+            <!-- Right Imagery -->
+            <div class="hero-visual-block">
+                <div class="hero-bottle-wrapper">
+                    <img src="assets/images/flores_lotion.webp" alt="Luxury Skincare Lotion" class="hero-bottle float-anim">
+                </div>
+                <div class="hero-botanical bot-1 parallax-element" data-speed="0.05">
+                    <img src="assets/images/hero-bot-1.webp" alt="Botanical Element">
+                </div>
+                <div class="hero-botanical bot-2 parallax-element" data-speed="-0.03">
+                    <img src="assets/images/hero-bot-2.webp" alt="Floral Element">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Luxury Shop by Category -->
+    <section class="luxury-categories" id="collections">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-eyebrow gs-reveal-cat">EXPLORE OUR COLLECTION</span>
+                <h2 class="gs-reveal-cat">Shop by Category</h2>
+                <div class="decorative-line gs-reveal-cat"></div>
+                <p class="gs-reveal-cat">Curated beauty essentials designed to elevate every step of your daily ritual.</p>
+            </div>
+
+            <div class="category-grid">
+                <!-- Card 1 -->
+                <div class="cat-card">
+                    <div class="cat-image-wrapper">
+                        <img src="assets/images/cat-skincare-new.webp" alt="Skincare">
+                        <div class="cat-overlay"></div>
+                    </div>
+                    <div class="cat-content">
+                        <div class="cat-number">01 / 03</div>
+                        <h3>SKINCARE</h3>
+                        <p class="cat-desc">Nourish, hydrate & restore</p>
+                        <a href="404.html" class="cat-link">EXPLORE &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="cat-card">
+                    <div class="cat-image-wrapper">
+                        <img src="assets/images/cat-makeup-new.webp" alt="Makeup">
+                        <div class="cat-overlay"></div>
+                    </div>
+                    <div class="cat-content">
+                        <div class="cat-number">02 / 03</div>
+                        <h3>MAKEUP</h3>
+                        <p class="cat-desc">Enhance your natural expression</p>
+                        <a href="404.html" class="cat-link">EXPLORE &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="cat-card">
+                    <div class="cat-image-wrapper">
+                        <img src="assets/images/cat-body-new.webp" alt="Body Care">
+                        <div class="cat-overlay"></div>
+                    </div>
+                    <div class="cat-content">
+                        <div class="cat-number">03 / 03</div>
+                        <h3>BODY CARE</h3>
+                        <p class="cat-desc">Indulge from head to toe</p>
+                        <a href="404.html" class="cat-link">EXPLORE &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- SECTION 04: The Beauty Ritual -->
+    <section class="beauty-ritual" id="ritual">
+        <div class="ritual-split">
+            <div class="ritual-image-container gs-reveal-ritual-img">
+                <img src="assets/images/cat-skincare.webp" alt="Beauty Ritual" class="ritual-bg">
+                <img src="assets/images/hero-bottle.webp" alt="Serum" class="ritual-floating parallax-bottle">
+            </div>
+            <div class="ritual-content gs-reveal-ritual-text">
+                <h2>YOUR DAILY BEAUTY RITUAL</h2>
+                <div class="ritual-timeline">
+                    <div class="timeline-line"></div>
+                    
+                    <div class="ritual-step">
+                        <div class="step-dot"></div>
+                        <div class="step-info">
+                            <h3>01 &mdash; Cleanse</h3>
+                            <p>Wash away impurities without stripping moisture.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="ritual-step">
+                        <div class="step-dot"></div>
+                        <div class="step-info">
+                            <h3>02 &mdash; Treat</h3>
+                            <p>Target concerns with potent, active serums.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="ritual-step">
+                        <div class="step-dot"></div>
+                        <div class="step-info">
+                            <h3>03 &mdash; Hydrate</h3>
+                            <p>Lock in moisture for a plump, radiant finish.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="ritual-step">
+                        <div class="step-dot"></div>
+                        <div class="step-info">
+                            <h3>04 &mdash; Protect</h3>
+                            <p>Shield your skin from daily environmental stressors.</p>
+                        </div>
+                    </div>
+                </div>
+                <a href="404.html" class="btn btn-luxury mt-4" style="background-color: var(--clr-charcoal); color: var(--clr-ivory); font-weight: 600; opacity: 1;">BUILD YOUR ROUTINE &rarr;</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 05: Editorial Hero (Cinematic Lab Redesign) -->
+    <section class="editorial-hero" id="ingredients">
+        
+        <!-- Subtle Animated Gradient & Grain are applied via CSS pseudo-elements -->
+        
+        <!-- Cursor following spotlight -->
+        <div class="editorial-spotlight"></div>
+        
+        <div class="editorial-container container">
+            
+            <!-- Left Side: Typography -->
+            <div class="editorial-left">
+                <div class="editorial-eyebrow gs-editorial-eyebrow">
+                    POWERED BY NATURE &times; BACKED BY SCIENCE
+                </div>
+                
+                <h2 class="editorial-headline gs-editorial-headline">
+                    <div class="line-mask"><span class="line-text">WHAT GOES INTO</span></div>
+                    <div class="line-mask"><span class="line-text">YOUR SKIN</span></div>
+                    <div class="line-mask"><span class="line-text">MATTERS.</span></div>
+                </h2>
+                
+                <p class="editorial-desc gs-editorial-desc">
+                    Thoughtfully selected ingredients. Clinically inspired formulations. Beautifully simple rituals.
+                </p>
+                
+                <a href="404.html" class="editorial-cta-wrapper gs-editorial-cta" style="text-decoration: none; cursor: pointer;">
+                    <button class="editorial-cta magnetic-btn" style="pointer-events: none;">
+                        <span class="cta-arrow">&rarr;</span>
+                        <div class="cta-border-svg">
+                            <svg viewBox="0 0 100 100" preserveAspectRatio="none">
+                                <circle cx="50" cy="50" r="48"></circle>
+                            </svg>
+                        </div>
+                    </button>
+                    <span class="cta-label">EXPLORE 06 ACTIVE INGREDIENTS</span>
+                </a>
+            </div>
+            
+            <!-- Right Side: Imagery & Product -->
+            <div class="editorial-right gs-editorial-right">
+                <div class="product-composition gs-parallax-product">
+                    <!-- Subtle liquid/botanical background textures -->
+                    <div class="composition-bg"></div>
+                    <!-- Main floating bottle -->
+                    <img src="assets/images/hero-bottle.webp" alt="Serum Face Cream" class="main-bottle floating-anim">
+                    <!-- Light reflection element -->
+                    <div class="light-reflection"></div>
+                </div>
+                
+                <!-- Vertical Elements -->
+                <div class="vertical-label">FORMULATED WITH INTENTION</div>
+                <div class="ingredient-counter">01 &mdash; 06 ACTIVE INGREDIENTS</div>
+                <div class="scroll-progress"><div class="scroll-progress-fill"></div></div>
+            </div>
+        </div>
+        
+        <!-- Marquee Bottom -->
+        <div class="editorial-marquee">
+            <div class="marquee-track">
+                <span>NATURE &bull; SCIENCE &bull; SKIN &bull; FORMULATION &bull; RITUAL &bull; NATURE &bull; SCIENCE &bull; SKIN &bull; FORMULATION &bull; RITUAL &bull; NATURE &bull; SCIENCE &bull; SKIN &bull; FORMULATION &bull; RITUAL &bull;</span>
+                <span>NATURE &bull; SCIENCE &bull; SKIN &bull; FORMULATION &bull; RITUAL &bull; NATURE &bull; SCIENCE &bull; SKIN &bull; FORMULATION &bull; RITUAL &bull; NATURE &bull; SCIENCE &bull; SKIN &bull; FORMULATION &bull; RITUAL &bull;</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 06: What's New For You -->
+    <section class="whats-new-section" id="whats-new">
+        <div class="container center">
+            <div class="whats-new-header gs-reveal-whatsnew">
+                <h2>WHAT'S NEW FOR YOU</h2>
+                <div class="script-overlay">Choose your type</div>
+            </div>
+
+            <div class="product-grid gs-reveal-whatsnew">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="product-img-box">
+                        <span class="sale-badge">SALE</span>
+                        <img src="assets/images/flores_lotion.webp" alt="Flores Intensive Body Lotion">
+                        <button class="quick-view-btn magnetic-btn" onclick="window.location.href='404.html'">QUICK VIEW</button>
+                    </div>
+                    <div class="product-info">
+                        <h3>FLORES INTENSIVE BODY LOTION</h3>
+                        <div class="price-box">
+                            <span class="old-price">Â£230.00</span>
+                            <span class="new-price">Â£200.00</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="product-img-box">
+                        <span class="sale-badge">SALE</span>
+                        <img src="assets/images/detox_cream.webp" alt="Detox Body Cream">
+                        <button class="quick-view-btn magnetic-btn" onclick="window.location.href='404.html'">QUICK VIEW</button>
+                    </div>
+                    <div class="product-info">
+                        <h3>DETOX BODY CREAM</h3>
+                        <div class="price-box">
+                            <span class="old-price">Â£150.00</span>
+                            <span class="new-price">Â£130.00</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 07: Bring Out the Hidden Beauty -->
+    <section class="hidden-beauty-section" id="hidden-beauty">
+        <!-- Floating Center Card -->
+        <div class="hidden-beauty-card gs-hidden-card">
+            <span class="card-eyebrow">TRENDING</span>
+            <h2>BRING OUT THE<br>HIDDEN BEAUTY</h2>
+            <p>Get styled with the high-fashion products and transform yourself.</p>
+        </div>
+
+        <div class="hidden-beauty-split">
+            <!-- Left: Product Showcase -->
+            <div class="hidden-beauty-left">
+                <div class="hb-floral-bg" style="background-image: url('assets/images/cat-body.webp');"></div>
+                <div class="hb-product-img gs-hb-product">
+                    <img src="assets/images/flores_lotion.webp" alt="Luxury Body Lotion">
+                </div>
+            </div>
+
+            <!-- Right: Beauty Editorial Slider -->
+            <div class="hidden-beauty-right gs-hb-slider">
+                <div class="hb-slide hb-slide-1 active">
+                    <img src="assets/images/beauty_contour.webp" alt="Beauty Contour Marking">
+                </div>
+                <div class="hb-slide hb-slide-2">
+                    <img src="assets/images/beauty_cotton.webp" alt="Applying Skincare">
+                </div>
+                <div class="hb-slide hb-slide-3">
+                    <img src="assets/images/beauty_glowing.webp" alt="Glowing Skin">
+                </div>
+                <div class="hb-slide hb-slide-4">
+                    <img src="assets/images/cat-skincare.webp" alt="Elegant Beauty Portrait">
+                </div>
+                
+                <div class="hb-progress">
+                    <div class="hb-progress-bar"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 08: Loved by Real Skin -->
+    <section class="editorial-testimonials" id="testimonials">
+        <div class="ed-test-header">
+            <div class="ed-bg-text">REAL SKIN</div>
+            <h2 class="gs-ed-reveal">LOVED BY REAL SKIN.</h2>
+            <p class="gs-ed-reveal">Real routines. Real results. Real confidence.</p>
+        </div>
+
+        <div class="ed-test-stage gs-ed-reveal" id="ed-stage">
+            
+            <div class="ed-test-left gs-ed-parallax-img">
+                <div class="ed-organic-shape gs-ed-parallax-shape"></div>
+                <div class="ed-img-container">
+                    <img src="assets/images/customer_aanya.webp" alt="Aanya" class="ed-cust-img active" data-index="0">
+                    <img src="assets/images/customer_sarah.webp" alt="Sarah" class="ed-cust-img" data-index="1">
+                    <img src="assets/images/customer_priya.webp" alt="Priya" class="ed-cust-img" data-index="2">
+                    <img src="assets/images/customer_meera.webp" alt="Meera" class="ed-cust-img" data-index="3">
+                    <img src="assets/images/customer_ananya.webp" alt="Ananya" class="ed-cust-img" data-index="4">
+                </div>
+                <div class="ed-verified-badge">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    <span>VERIFIED CUSTOMER</span>
+                </div>
+            </div>
+
+            <div class="ed-test-right">
+                <div class="ed-quote-mark gs-ed-parallax-quote">&ldquo;</div>
+                
+                <div class="ed-quote-content">
+                    <div class="ed-quote-text-container">
+                        <h3 id="ed-quote-text">"My skin has never felt this hydrated."</h3>
+                    </div>
+                    
+                    <div class="ed-cust-details">
+                        <div class="ed-rating">&starf;&starf;&starf;&starf;&starf;</div>
+                        <div class="ed-name-row">
+                            <strong id="ed-cust-name">Aanya</strong>
+                        </div>
+                        <div class="ed-product-row">
+                            <div class="ed-prod-thumb">
+                                <img id="ed-prod-img" src="assets/images/detox_cream.webp" alt="Product">
+                            </div>
+                            <span id="ed-prod-name">Purchased: Hydrating Face Cream</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="ed-slider-controls">
+                    <button class="ed-ctrl-btn" id="ed-prev">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M15 18l-6-6 6-6"></path></svg>
+                    </button>
+                    <div class="ed-progress-container" id="ed-dots">
+                        <button class="ed-dot active" data-index="0" onclick="goToEdTestimonial(0)">1</button>
+                        <button class="ed-dot" data-index="1" onclick="goToEdTestimonial(1)">2</button>
+                        <button class="ed-dot" data-index="2" onclick="goToEdTestimonial(2)">3</button>
+                        <button class="ed-dot" data-index="3" onclick="goToEdTestimonial(3)">4</button>
+                        <button class="ed-dot" data-index="4" onclick="goToEdTestimonial(4)">5</button>
+                    </div>
+                    <button class="ed-ctrl-btn" id="ed-next">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 18l6-6-6-6"></path></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="ed-social-proof">
+            <div class="ed-social-label">JOIN THE BEAUTY COMMUNITY <br> <span>@STACKLYBEAUTY</span></div>
+            <div class="ed-marquee">
+                <div class="ed-marquee-inner">
+                    <span>REAL SKIN &bull; REAL ROUTINES &bull; REAL RESULTS &bull; REAL BEAUTY &bull; </span>
+                    <span>REAL SKIN &bull; REAL ROUTINES &bull; REAL RESULTS &bull; REAL BEAUTY &bull; </span>
+                    <span>REAL SKIN &bull; REAL ROUTINES &bull; REAL RESULTS &bull; REAL BEAUTY &bull; </span>
+                    <span>REAL SKIN &bull; REAL ROUTINES &bull; REAL RESULTS &bull; REAL BEAUTY &bull; </span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 09: Cinematic Ritual Experience -->
+    <section class="cinematic-ritual-section" id="ritual">
+        <div class="ritual-header container center">
+            <span class="section-eyebrow gs-ritual-reveal">CREATE YOUR RITUAL</span>
+            <div class="ritual-title-mask">
+                <h2 class="gs-ritual-reveal">EVERY STEP. EVERY DAY. YOUR WAY.</h2>
+            </div>
+            <p class="gs-ritual-reveal">A thoughtful ritual designed to cleanse, treat, hydrate, and reveal your natural glow.</p>
+        </div>
+
+        <div class="ritual-immersive-container">
+            <!-- Parallax Layers -->
+            <div class="ritual-layer ritual-bg"></div>
+            
+            <div class="ritual-layer ritual-image-wrapper">
+                <img src="assets/images/cat-skincare.webp" alt="Cinematic Skincare Ritual" class="ritual-main-img">
+                
+                <!-- Hotspots Overlay -->
+                <div class="ritual-hotspots-overlay">
+                    
+                    <!-- Hotspot 1: Cleanse -->
+                    <div class="rit-hotspot" data-step="1" style="top: 30%; left: 20%;">
+                        <div class="rit-hotspot-circle">
+                            <div class="rit-hotspot-dot"></div>
+                            <div class="rit-hotspot-ring"></div>
+                        </div>
+                        <div class="rit-product-card">
+                            <h5>PURIFYING CLEANSER</h5>
+                            <p>Start with a fresh, clean canvas.</p>
+                            <a href="404.html" class="rit-explore-link">EXPLORE &rarr;</a>
+                        </div>
+                    </div>
+
+                    <!-- Hotspot 2: Treat -->
+                    <div class="rit-hotspot" data-step="2" style="top: 45%; left: 45%;">
+                        <div class="rit-hotspot-circle">
+                            <div class="rit-hotspot-dot"></div>
+                            <div class="rit-hotspot-ring"></div>
+                        </div>
+                        <div class="rit-product-card">
+                            <h5>RADIANCE SERUM</h5>
+                            <p>Target your skin with concentrated care.</p>
+                            <a href="404.html" class="rit-explore-link">EXPLORE &rarr;</a>
+                        </div>
+                    </div>
+
+                    <!-- Hotspot 3: Hydrate -->
+                    <div class="rit-hotspot" data-step="3" style="top: 65%; left: 35%;">
+                        <div class="rit-hotspot-circle">
+                            <div class="rit-hotspot-dot"></div>
+                            <div class="rit-hotspot-ring"></div>
+                        </div>
+                        <div class="rit-product-card">
+                            <h5>HYDRATING FACE CREAM</h5>
+                            <p>Restore moisture and softness.</p>
+                            <a href="404.html" class="rit-explore-link">EXPLORE &rarr;</a>
+                        </div>
+                    </div>
+
+                    <!-- Hotspot 4: Nourish -->
+                    <div class="rit-hotspot" data-step="4" style="top: 55%; left: 65%;">
+                        <div class="rit-hotspot-circle">
+                            <div class="rit-hotspot-dot"></div>
+                            <div class="rit-hotspot-ring"></div>
+                        </div>
+                        <div class="rit-product-card">
+                            <h5>NOURISHING NIGHT BALM</h5>
+                            <p>Seal in hydration with rich nourishment.</p>
+                            <a href="404.html" class="rit-explore-link">EXPLORE &rarr;</a>
+                        </div>
+                    </div>
+
+                    <!-- Hotspot 5: Glow -->
+                    <div class="rit-hotspot" data-step="5" style="top: 35%; left: 80%;">
+                        <div class="rit-hotspot-circle">
+                            <div class="rit-hotspot-dot"></div>
+                            <div class="rit-hotspot-ring"></div>
+                        </div>
+                        <div class="rit-product-card">
+                            <h5>VITAMIN C GLOW OIL</h5>
+                            <p>Finish your ritual with radiant skin.</p>
+                            <a href="404.html" class="rit-explore-link">EXPLORE &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vertical Progress Indicator -->
+                <div class="ritual-progress-indicator">
+                    <div class="rit-prog-line-bg"></div>
+                    <div class="rit-prog-line-fill"></div>
+                    <div class="rit-prog-step" data-step="1">01</div>
+                    <div class="rit-prog-step" data-step="2">02</div>
+                    <div class="rit-prog-step" data-step="3">03</div>
+                    <div class="rit-prog-step" data-step="4">04</div>
+                    <div class="rit-prog-step" data-step="5">05</div>
+                </div>
+            </div>
+            
+        </div>
+
+        <div class="ritual-footer container center">
+            <h3>YOUR SKIN. YOUR RITUAL.</h3>
+            <p>Build a routine that feels as good as it looks.</p>
+            <a href="404.html" class="btn-solid ritual-cta">
+                <span>EXPLORE THE COLLECTION</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-theme" id="contact">
+        <div class="footer-theme-container container">
+            <div class="footer-theme-col brand-col">
+                <h3 class="footer-logo"><img src="stackly logo.webp" alt="Stackly" style="height: 75px; min-height: 0; width: auto; background-color: transparent; object-fit: contain;"></h3>
+                <h2>Elevating beauty<br>through nature.</h2>
+                <a href="404.html" class="btn-solid theme-accent-btn">Explore Collection &rarr;</a>
+            </div>
+            
+            <div class="footer-theme-col links-col">
+                <h4>SHOP</h4>
+                <ul>
+                    <li><a href="404.html">Skincare</a></li>
+                    <li><a href="404.html">Makeup</a></li>
+                    <li><a href="404.html">Body</a></li>
+                    <li><a href="404.html">New Arrivals</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-theme-col links-col">
+                <h4>EXPLORE</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="shop.html">Shop</a></li>
+                    <li><a href="collections.html">Collections</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-theme-col contact-col">
+                <h4>GET IN TOUCH</h4>
+                <p>MMR Complex, Salem - 636 003<br>Tamil Nadu, India</p>
+                <p class="mt-2">+91 74880 99999</p>
+                <p class="mt-2">info@stackly.com</p>
+                <p class="mt-2">Mon &ndash; Sat: 8:00am &ndash; 6:00pm</p>
+            </div>
+        </div>
+        
+        <div class="footer-theme-bottom container">
+            <p>&copy; 2026 STACKLY Beauty. All Rights Reserved.</p>
+            <div class="social-circles">
+                <a href="404.html"><svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+                <a href="404.html"><svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a>
+                <a href="404.html"><svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg></a>
+                <a href="404.html"><svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33 2.78 2.78 0 0 0 1.94 2c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.33 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script4.js?v=3"></script>
+    <script>
+        feather.replace();
+    </script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+

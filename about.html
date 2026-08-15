@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - STACKLY Premium Beauty</title>
+    <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Great+Vibes&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/feather-icons"></script>
+    <link rel="stylesheet" href="styles4.css">
+    <link rel="stylesheet" href="about.css">
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="marquee">
+            <div class="marquee-content">
+                <span>Free shipping on orders over $50</span>
+                <span class="marquee-dot">&bull;</span>
+                <span>Cruelty-free &amp; Vegan</span>
+                <span class="marquee-dot">&bull;</span>
+                <span>10% off your first order with code GLOW10</span>
+                <span class="marquee-dot">&bull;</span>
+                <span>Free shipping on orders over $50</span>
+                <span class="marquee-dot">&bull;</span>
+                <span>Cruelty-free &amp; Vegan</span>
+                <span class="marquee-dot">&bull;</span>
+                <span>10% off your first order with code GLOW10</span>
+                <span class="marquee-dot">&bull;</span>
+                <span>Free shipping on orders over $50</span>
+                <span class="marquee-dot">&bull;</span>
+                <span>Cruelty-free &amp; Vegan</span>
+                <span class="marquee-dot">&bull;</span>
+                <span>10% off your first order with code GLOW10</span>
+                <span class="marquee-dot">&bull;</span>
+                <span>Free shipping on orders over $50</span>
+                <span class="marquee-dot">&bull;</span>
+                <span>Cruelty-free &amp; Vegan</span>
+                <span class="marquee-dot">&bull;</span>
+                <span>10% off your first order with code GLOW10</span>
+            </div>
+        </div>
+    </div>
+        <header class="header">
+        <div class="header-container">
+            <div class="mobile-menu-toggle" id="mobileMenuBtn">
+                <i data-feather="menu"></i>
+            </div>
+            <a href="index.html" class="logo"><img src="stackly logo.webp" alt="Stackly" style="height: 50px; min-height: 0; width: auto; background-color: transparent; object-fit: contain;"></a>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="shop.html">SHOP</a></li>
+                    <li><a href="collections.html">COLLECTIONS</a></li>
+                    <li><a href="about.html" class="active">ABOUT</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <a href="404.html" aria-label="Search"><i data-feather="search"></i></a>
+                <button class="cart-btn" aria-label="Cart" onclick="window.location.href='404.html'">
+                    <i data-feather="shopping-bag"></i>
+                    <span class="cart-count">0</span>
+                </button>
+                <a href="login.html" class="btn-login">Login</a>
+            </div>
+        </div>
+    </header>
+    <!-- Mobile Menu -->
+    <div class="mobile-nav-overlay" id="mobileNavOverlay"></div>
+    <div class="mobile-nav" id="mobileNav">
+        <div class="mobile-nav-header nav-item-animate">
+            <button class="close-btn" id="closeMobileNav"><i data-feather="x"></i></button>
+        </div>
+        <ul class="mobile-nav-links">
+            <li class="nav-item-animate"><a href="index.html">HOME</a></li>
+            <li class="nav-item-animate"><a href="shop.html">SHOP</a></li>
+            <li class="nav-item-animate"><a href="collections.html">COLLECTIONS</a></li>
+            <li class="nav-item-animate"><a href="about.html" class="active">ABOUT</a></li>
+            <li class="nav-item-animate"><a href="contact.html">CONTACT</a></li>
+        </ul>
+        <div class="mobile-nav-footer nav-item-animate">
+            <a href="login.html" class="btn btn-primary mobile-login-btn">
+                <i data-feather="user"></i> Login
+            </a>
+        </div>
+    </div>
+
+    <!-- Cart Drawer -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <div class="cart-drawer" id="cartDrawer">
+        <div class="cart-header">
+            <h2>Your Cart</h2>
+            <button class="close-btn" id="closeCart"><i data-feather="x"></i></button>
+        </div>
+        <div class="cart-items" id="cartItemsContainer">
+            <p class="empty-cart-msg">Your cart is currently empty.</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Subtotal</span>
+                <span id="cartSubtotal">.00</span>
+            </div>
+            <button class="checkout-btn">Checkout</button>
+        </div>
+    </div>
+    <main class="about-main">
+        <!-- 01 — CINEMATIC BRAND HERO -->
+        <section class="ab-hero">
+            <div class="ab-hero-bg-text">STACKLY</div>
+            <div class="ab-hero-container">
+                <div class="ab-hero-content">
+                    <span class="ab-eyebrow">THE STACKLY STORY</span>
+                    <h1 class="ab-h1">
+                        <span class="ab-line"><span class="ab-line-inner">BEAUTY, MADE</span></span>
+                        <span class="ab-line"><span class="ab-line-inner">A LITTLE MORE</span></span>
+                        <span class="ab-line"><span class="ab-line-inner">INTENTIONAL.</span></span>
+                    </h1>
+                    <p class="ab-hero-p">Thoughtfully created skincare for rituals that feel as beautiful as the results.</p>
+                </div>
+                <div class="ab-hero-img-wrap">
+                    <img src="assets/images/beauty_glowing.webp" alt="STACKLY Brand Story" class="ab-hero-img">
+                    <div class="ab-est-label">EST. 2026</div>
+                </div>
+            </div>
+            <div class="ab-scroll-indicator">
+                <div class="ab-scroll-dot"></div>
+            </div>
+        </section>
+
+                <!-- 02 — OUR PHILOSOPHY -->
+        <section class="ab-philosophy">
+            <div class="ab-phil-container">
+                
+                <div class="ab-phil-left">
+                    <span class="ab-phil-eyebrow">OUR PHILOSOPHY</span>
+                    <h2 class="ab-phil-statement">
+                        <span class="ab-phil-line-mask"><span class="ab-phil-text-line">SKINCARE SHOULD</span></span>
+                        <span class="ab-phil-line-mask"><span class="ab-phil-text-line">FEEL LIKE A RITUAL,</span></span>
+                        <span class="ab-phil-line-mask"><span class="ab-phil-text-line">NOT A CHORE.</span></span>
+                    </h2>
+                    
+                    <div class="ab-phil-body">
+                        <div class="ab-phil-line"></div>
+                        <div class="ab-phil-text-block">
+                            <span class="ab-phil-num">01</span>
+                            <p>We believe beautiful skincare begins with thoughtful formulas, considered ingredients and simple rituals that fit naturally into everyday life.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="ab-phil-right">
+                    <div class="ab-phil-img-wrap">
+                        <img src="assets/images/customer_ananya.webp" alt="Skincare Ritual">
+                    </div>
+                    <div class="ab-phil-circle-spin">
+                        <svg viewBox="0 0 100 100" width="200" height="200">
+                            <path id="curve" d="M 50, 50 m -40, 0 a 40,40 0 1,1 80,0 a 40,40 0 1,1 -80,0" fill="transparent"/>
+                            <text width="500">
+                                <textPath xlink:href="#curve" class="ab-phil-circle-text">
+                                    THE STACKLY PHILOSOPHY &bull; NATURAL BEAUTY &bull; 
+                                </textPath>
+                            </text>
+                        </svg>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+                <!-- 03 — WHAT WE BELIEVE -->
+        <section class="ab-beliefs-wrapper">
+            <div class="ab-beliefs">
+                
+                <div class="ab-panel active">
+                    <div class="ab-panel-num">01</div>
+                    <div class="ab-panel-img-wrap">
+                        <img src="assets/images/prod-1.webp" alt="Simplicity">
+                    </div>
+                    <div class="ab-panel-content">
+                        <h2>SIMPLICITY</h2>
+                        <p>Thoughtful formulas without unnecessary complexity. We strip away the filler and focus only on what your skin truly needs. Every ingredient earns its place, resulting in pure, potent, and elegantly simple skincare that delivers real results without overwhelming your skin barrier.</p>
+                    </div>
+                    <div class="ab-panel-divider"></div>
+                </div>
+
+                <div class="ab-panel">
+                    <div class="ab-panel-num">02</div>
+                    <div class="ab-panel-img-wrap">
+                        <img src="assets/images/beauty_cotton.webp" alt="Ritual">
+                    </div>
+                    <div class="ab-panel-content">
+                        <h2>RITUAL</h2>
+                        <p>Small moments of care that become part of your everyday rhythm. Skincare isn't just about the physical results—it’s about the mental pause. Our textures, scents, and application methods are meticulously designed to ground you, turning a daily necessity into a luxurious ritual of self-care.</p>
+                    </div>
+                    <div class="ab-panel-divider"></div>
+                </div>
+
+                <div class="ab-panel">
+                    <div class="ab-panel-num">03</div>
+                    <div class="ab-panel-img-wrap">
+                        <img src="assets/images/beauty_contour.webp" alt="Beauty">
+                    </div>
+                    <div class="ab-panel-content">
+                        <h2>BEAUTY</h2>
+                        <p>Products designed to make both your shelf and your skin feel beautiful. We believe aesthetics matter. From the heavy glass vessels that catch the morning light to the radiant glow our formulas leave behind, every detail is considered to celebrate the art of natural beauty.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+                <!-- 04 — THE STACKLY PROCESS -->
+        <section class="ab-process">
+            <div class="ab-process-header">
+                <h2>FROM FORMULA TO RITUAL.</h2>
+            </div>
+            
+            <div class="ab-v-timeline-wrapper">
+                <div class="ab-v-line-base"></div>
+                <div class="ab-v-line-active"></div>
+                
+                <!-- Stage 1 -->
+                <div class="ab-v-stage">
+                    <div class="ab-v-stage-content left">
+                        <div class="ab-v-num">01</div>
+                        <h3>DISCOVER</h3>
+                        <p>Understanding skin and everyday needs.</p>
+                    </div>
+                    <div class="ab-v-stage-dot"></div>
+                    <div class="ab-v-stage-img right">
+                        <div class="ab-v-img-wrap">
+                            <img src="assets/images/customer_sarah.webp" alt="Discover">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Stage 2 -->
+                <div class="ab-v-stage">
+                    <div class="ab-v-stage-img left">
+                        <div class="ab-v-img-wrap">
+                            <img src="assets/images/flores_lotion.webp" alt="Create">
+                        </div>
+                    </div>
+                    <div class="ab-v-stage-dot"></div>
+                    <div class="ab-v-stage-content right">
+                        <div class="ab-v-num">02</div>
+                        <h3>CREATE</h3>
+                        <p>Developing thoughtful formulas.</p>
+                    </div>
+                </div>
+
+                <!-- Stage 3 -->
+                <div class="ab-v-stage">
+                    <div class="ab-v-stage-content left">
+                        <div class="ab-v-num">03</div>
+                        <h3>REFINE</h3>
+                        <p>Testing, balancing and perfecting every detail.</p>
+                    </div>
+                    <div class="ab-v-stage-dot"></div>
+                    <div class="ab-v-stage-img right">
+                        <div class="ab-v-img-wrap">
+                            <img src="assets/images/detox_cream.webp" alt="Refine">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Stage 4 -->
+                <div class="ab-v-stage">
+                    <div class="ab-v-stage-img left">
+                        <div class="ab-v-img-wrap">
+                            <img src="assets/images/customer_meera.webp" alt="Ritual">
+                        </div>
+                    </div>
+                    <div class="ab-v-stage-dot"></div>
+                    <div class="ab-v-stage-content right">
+                        <div class="ab-v-num">04</div>
+                        <h3>RITUAL</h3>
+                        <p>Bringing the finished formula into your everyday routine.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 05 — FINAL BRAND STATEMENT + CTA -->
+        <section class="ab-final">
+            <img src="assets/images/beauty_elegant.webp" alt="STACKLY Routine" class="ab-final-bg">
+            <div class="ab-final-overlay"></div>
+            <div class="ab-final-bg-text">STACKLY</div>
+            
+            <div class="ab-final-content">
+                <h2 class="ab-final-h2">
+                    <span class="ab-f-line"><span class="ab-f-line-inner">YOUR SKIN.</span></span>
+                    <span class="ab-f-line"><span class="ab-f-line-inner">YOUR RITUAL.</span></span>
+                    <span class="ab-f-line"><span class="ab-f-line-inner">YOUR BEAUTY.</span></span>
+                </h2>
+                <p>Welcome to STACKLY &mdash; skincare created for the moments you make your own.</p>
+                
+                <a href="404.html" class="ab-magnetic-btn">
+                    <span>EXPLORE THE COLLECTION <br>&rarr;</span>
+                </a>
+            </div>
+            
+            <div class="ab-final-footer">
+                <span>BEAUTY / RITUAL / EVERY DAY</span>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer-theme" id="contact">
+        <div class="footer-theme-container container">
+            <div class="footer-theme-col brand-col">
+                <h3 class="footer-logo"><img src="stackly logo.webp" alt="Stackly" style="height: 75px; min-height: 0; width: auto; background-color: transparent; object-fit: contain;"></h3>
+                <h2>Elevating beauty<br>through nature.</h2>
+                <a href="404.html" class="btn-solid theme-accent-btn">Explore Collection &rarr;</a>
+            </div>
+            
+            <div class="footer-theme-col links-col">
+                <h4>SHOP</h4>
+                <ul>
+                    <li><a href="404.html">Skincare</a></li>
+                    <li><a href="404.html">Makeup</a></li>
+                    <li><a href="404.html">Body</a></li>
+                    <li><a href="404.html">New Arrivals</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-theme-col links-col">
+                <h4>EXPLORE</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="shop.html">Shop</a></li>
+                    <li><a href="collections.html">Collections</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-theme-col contact-col">
+                <h4>GET IN TOUCH</h4>
+                <p>MMR Complex, Salem - 636 003<br>Tamil Nadu, India</p>
+                <p class="mt-2">+91 74880 99999</p>
+                <p class="mt-2">info@stackly.com</p>
+                <p class="mt-2">Mon &ndash; Sat: 8:00am &ndash; 6:00pm</p>
+            </div>
+        </div>
+        
+        <div class="footer-theme-bottom container">
+            <p>&copy; 2026 STACKLY Beauty. All Rights Reserved.</p>
+            <div class="social-circles">
+                <a href="404.html"><svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+                <a href="404.html"><svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a>
+                <a href="404.html"><svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg></a>
+                <a href="404.html"><svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33 2.78 2.78 0 0 0 1.94 2c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.33 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script>feather.replace();</script>
+    <script src="script4.js"></script>
+    <script src="about.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
