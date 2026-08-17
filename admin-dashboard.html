@@ -83,9 +83,21 @@
     <main class="main-content">
       <header class="top-header fade-in">
         <h1 class="page-title" id="dashboard-title">Store Overview</h1>
-        <div class="user-profile">
-          <span style="font-weight: 500; font-size: 0.9rem;" id="user-email">admin@stackly.com</span>
-          <div class="user-avatar" id="user-avatar" style="background-color: #2A2A2A;">A</div>
+        <div class="user-profile dropdown-container" style="position: relative;">
+          <button class="profile-btn" id="profileDropdownBtn" aria-expanded="false" style="background: none; border: none; cursor: pointer; display: flex; align-items: center; padding: 0;">
+            <div class="user-avatar" id="user-avatar" style="background-color: #2A2A2A;">A</div>
+          </button>
+          
+          <div class="profile-dropdown" id="profileDropdown" style="display: none;">
+            <div class="dropdown-header" style="border-bottom: 1px solid #eee; padding-bottom: 0.8rem; margin-bottom: 0.8rem;">
+              <h4 id="dropdown-name" style="margin: 0; color: var(--text-dark); font-size: 1.1rem; font-weight: 600;">Admin</h4>
+              <p id="dropdown-email" style="margin: 0; color: var(--text-gray); font-size: 0.85rem;">admin@stackly.com</p>
+            </div>
+            <ul style="list-style: none; padding: 0; margin: 0;">
+              <li style="margin-bottom: 0.5rem;"><a href="index.html" style="display: flex; align-items: center; gap: 10px; color: var(--text-dark); text-decoration: none; padding: 0.5rem; border-radius: 4px; transition: background 0.2s;"><i class="fa-solid fa-arrow-left"></i> Back to Home</a></li>
+              <li><a href="login.html" style="display: flex; align-items: center; gap: 10px; color: #e74c3c; text-decoration: none; padding: 0.5rem; border-radius: 4px; transition: background 0.2s;"><i class="fa-solid fa-arrow-right-from-bracket"></i> Log out</a></li>
+            </ul>
+          </div>
         </div>
       </header>
 

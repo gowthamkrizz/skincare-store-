@@ -326,7 +326,7 @@ document.addEventListener('DOMContentLoaded', () => {
         'Vitamin C': 'assets/images/prod-2.webp',
         'Hyaluronic Acid': 'assets/images/flores_lotion.webp',
         'Lightweight Lotion': 'assets/images/prod-3.webp',
-        'Rich Cream': 'assets/images/cinematic_ritual_tray_dark.webp',
+        'Rich Cream': 'assets/images/prod-4.webp',
         'Glow Oil': 'assets/images/detox_cream.webp',
         'Mineral SPF': 'assets/images/beauty_glowing.webp'
     };

@@ -31,23 +31,39 @@ document.addEventListener('DOMContentLoaded', () => {
   
   const titleElem = document.getElementById('dashboard-title');
   const avatarElem = document.getElementById('user-avatar');
-  const emailElem = document.getElementById('user-email'); // Used in admin mainly
+  const dropdownName = document.getElementById('dropdown-name');
+  const dropdownEmail = document.getElementById('dropdown-email');
+  const profileBtn = document.getElementById('profileDropdownBtn');
+  const profileDropdown = document.getElementById('profileDropdown');
 
   if (titleElem) {
     // If it's the user dashboard
     if (titleElem.innerHTML.includes('Welcome back')) {
       titleElem.innerHTML = `Welcome back, ${userName}! ✨`;
     } 
-    // If it's the admin dashboard, we could update a different text, 
-    // but the title is "Store Overview". The email could go into the profile area.
   }
   
   if (avatarElem) {
     avatarElem.textContent = userName.charAt(0).toUpperCase();
   }
 
-  if (emailElem) {
-    emailElem.textContent = userEmail;
+  if (dropdownName) dropdownName.textContent = userName;
+  if (dropdownEmail) dropdownEmail.textContent = userEmail;
+
+  if (profileBtn && profileDropdown) {
+    profileBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const isVisible = profileDropdown.style.display === 'block';
+      profileDropdown.style.display = isVisible ? 'none' : 'block';
+      profileBtn.setAttribute('aria-expanded', !isVisible);
+    });
+
+    document.addEventListener('click', (e) => {
+      if (!profileDropdown.contains(e.target) && e.target !== profileBtn) {
+        profileDropdown.style.display = 'none';
+        profileBtn.setAttribute('aria-expanded', 'false');
+      }
+    });
   }
 
   // 2. Tab Switching Logic
